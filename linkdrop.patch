@@ -1,0 +1,2398 @@
+diff --git a/app/android/app/build.gradle b/app/android/app/build.gradle
+index 19cb196..22fce04 100644
+--- a/app/android/app/build.gradle
++++ b/app/android/app/build.gradle
+@@ -41,7 +41,7 @@ android {
+     }
+ 
+     defaultConfig {
+-        applicationId "org.localsend.localsend_app"
++        applicationId "com.linkdrop.app"
+         // You can update the following values to match your application needs.
+         // For more information, see: https://docs.flutter.dev/deployment/android#reviewing-the-build-configuration.
+         minSdkVersion flutter.minSdkVersion
+diff --git a/app/android/app/src/main/AndroidManifest.xml b/app/android/app/src/main/AndroidManifest.xml
+index 4a99120..db44337 100644
+--- a/app/android/app/src/main/AndroidManifest.xml
++++ b/app/android/app/src/main/AndroidManifest.xml
+@@ -27,7 +27,7 @@
+     <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
+ 
+     <application
+-        android:label="LocalSend"
++        android:label="Link Drop"
+         android:name="${applicationName}"
+         android:usesCleartextTraffic="true"
+         android:banner="@drawable/banner"
+@@ -78,7 +78,7 @@
+         <service
+             android:name=".QuickTileService"
+             android:icon="@mipmap/ic_launcher_quicktile_foreground"
+-            android:label="LocalSend"
++            android:label="Link Drop"
+             android:process=":quick_tile_service"
+             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
+             android:exported="true"
+diff --git a/app/assets/i18n/ar.json b/app/assets/i18n/ar.json
+index f87458b..d06844a 100644
+--- a/app/assets/i18n/ar.json
++++ b/app/assets/i18n/ar.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "اقبل",
+     "accepted": "قُبلت",
+diff --git a/app/assets/i18n/az.json b/app/assets/i18n/az.json
+index 7ee2778..3a1127d 100644
+--- a/app/assets/i18n/az.json
++++ b/app/assets/i18n/az.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Qəbul et",
+     "accepted": "Qəbul edildi",
+diff --git a/app/assets/i18n/be.json b/app/assets/i18n/be.json
+index ad9cea3..0921357 100644
+--- a/app/assets/i18n/be.json
++++ b/app/assets/i18n/be.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Прыняць",
+     "accepted": "Прынята",
+diff --git a/app/assets/i18n/bg.json b/app/assets/i18n/bg.json
+index 0717145..497cfd6 100644
+--- a/app/assets/i18n/bg.json
++++ b/app/assets/i18n/bg.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Приеми",
+     "accepted": "Прието",
+diff --git a/app/assets/i18n/bn.json b/app/assets/i18n/bn.json
+index 2ba563a..5e45736 100644
+--- a/app/assets/i18n/bn.json
++++ b/app/assets/i18n/bn.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "লোকালসেন্ড",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "অ্যাকসেপ্ট করুন",
+     "accepted": "অ্যাকসেপ্টেড",
+diff --git a/app/assets/i18n/ca.json b/app/assets/i18n/ca.json
+index 750de99..7f44029 100644
+--- a/app/assets/i18n/ca.json
++++ b/app/assets/i18n/ca.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Accepta",
+     "accepted": "Acceptat",
+diff --git a/app/assets/i18n/cs.json b/app/assets/i18n/cs.json
+index 803f8b3..0b2b095 100644
+--- a/app/assets/i18n/cs.json
++++ b/app/assets/i18n/cs.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Přijmout",
+     "accepted": "Přijato",
+diff --git a/app/assets/i18n/da.json b/app/assets/i18n/da.json
+index 04b16c7..a7dd698 100644
+--- a/app/assets/i18n/da.json
++++ b/app/assets/i18n/da.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Acceptér",
+     "accepted": "Accepteret",
+diff --git a/app/assets/i18n/de.json b/app/assets/i18n/de.json
+index 6a9a669..cf5b083 100644
+--- a/app/assets/i18n/de.json
++++ b/app/assets/i18n/de.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Akzeptieren",
+     "accepted": "Akzeptiert",
+diff --git a/app/assets/i18n/el.json b/app/assets/i18n/el.json
+index ebd4581..38bb68f 100644
+--- a/app/assets/i18n/el.json
++++ b/app/assets/i18n/el.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Αποδοχή",
+     "accepted": "Αποδεκτό",
+diff --git a/app/assets/i18n/en-IN.json b/app/assets/i18n/en-IN.json
+index 65eeef4..c1e53cb 100644
+--- a/app/assets/i18n/en-IN.json
++++ b/app/assets/i18n/en-IN.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Accept",
+     "accepted": "Accepted",
+diff --git a/app/assets/i18n/en.json b/app/assets/i18n/en.json
+index 06e521b..f055701 100644
+--- a/app/assets/i18n/en.json
++++ b/app/assets/i18n/en.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Accept",
+     "accepted": "Accepted",
+diff --git a/app/assets/i18n/es-ES.json b/app/assets/i18n/es-ES.json
+index 2987eb6..100ebe0 100644
+--- a/app/assets/i18n/es-ES.json
++++ b/app/assets/i18n/es-ES.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Aceptar",
+     "accepted": "Aceptado",
+diff --git a/app/assets/i18n/et.json b/app/assets/i18n/et.json
+index 1d17a21..25bc2c6 100644
+--- a/app/assets/i18n/et.json
++++ b/app/assets/i18n/et.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Nõustu",
+     "accepted": "Nõustusid",
+diff --git a/app/assets/i18n/eu.json b/app/assets/i18n/eu.json
+index e407adb..3759fac 100644
+--- a/app/assets/i18n/eu.json
++++ b/app/assets/i18n/eu.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Onartu",
+     "accepted": "Onartuta",
+diff --git a/app/assets/i18n/fa.json b/app/assets/i18n/fa.json
+index 38e6e73..218d31b 100644
+--- a/app/assets/i18n/fa.json
++++ b/app/assets/i18n/fa.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "لوکال‌سند",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "پذیرفتن",
+     "accepted": "پذیرفته شد",
+diff --git a/app/assets/i18n/fi.json b/app/assets/i18n/fi.json
+index 58e4af4..0627ec7 100644
+--- a/app/assets/i18n/fi.json
++++ b/app/assets/i18n/fi.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Hyväksy",
+     "accepted": "Hyväksytty",
+diff --git a/app/assets/i18n/fil-PH.json b/app/assets/i18n/fil-PH.json
+index 1131051..49163f8 100644
+--- a/app/assets/i18n/fil-PH.json
++++ b/app/assets/i18n/fil-PH.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Tanggapin",
+     "accepted": "Tinanggap",
+diff --git a/app/assets/i18n/fr.json b/app/assets/i18n/fr.json
+index 7301398..71a06fd 100644
+--- a/app/assets/i18n/fr.json
++++ b/app/assets/i18n/fr.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Accepter",
+     "accepted": "Accepté",
+diff --git a/app/assets/i18n/ga.json b/app/assets/i18n/ga.json
+index 7589f9c..86bb120 100644
+--- a/app/assets/i18n/ga.json
++++ b/app/assets/i18n/ga.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Glac",
+     "accepted": "Glactha",
+diff --git a/app/assets/i18n/gl.json b/app/assets/i18n/gl.json
+index dc75ad3..b0e4e29 100644
+--- a/app/assets/i18n/gl.json
++++ b/app/assets/i18n/gl.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Aceptar",
+     "accepted": "Aceptado",
+diff --git a/app/assets/i18n/gu.json b/app/assets/i18n/gu.json
+index d6a3f47..f986056 100644
+--- a/app/assets/i18n/gu.json
++++ b/app/assets/i18n/gu.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "સ્વીકારો",
+     "accepted": "સ્વીકાર્યો",
+diff --git a/app/assets/i18n/he.json b/app/assets/i18n/he.json
+index 486927f..4443159 100644
+--- a/app/assets/i18n/he.json
++++ b/app/assets/i18n/he.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "אישור",
+     "accepted": "התקבל",
+diff --git a/app/assets/i18n/hi.json b/app/assets/i18n/hi.json
+index 649c1ef..06b9acc 100644
+--- a/app/assets/i18n/hi.json
++++ b/app/assets/i18n/hi.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "स्थानीय भेजें (फाइल भेजो)",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "स्वीकार करें",
+     "accepted": "स्वीकृत",
+diff --git a/app/assets/i18n/hu.json b/app/assets/i18n/hu.json
+index 2c70eef..55e7f54 100644
+--- a/app/assets/i18n/hu.json
++++ b/app/assets/i18n/hu.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Elfogad",
+     "accepted": "Elfogadva",
+diff --git a/app/assets/i18n/hy.json b/app/assets/i18n/hy.json
+index d65530c..c1ae217 100644
+--- a/app/assets/i18n/hy.json
++++ b/app/assets/i18n/hy.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Ընդունել",
+     "accepted": "Ընդունված է",
+diff --git a/app/assets/i18n/id.json b/app/assets/i18n/id.json
+index 2512da7..01f3c85 100644
+--- a/app/assets/i18n/id.json
++++ b/app/assets/i18n/id.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Terima",
+     "accepted": "Diterima",
+diff --git a/app/assets/i18n/it.json b/app/assets/i18n/it.json
+index cd132b4..4e50975 100644
+--- a/app/assets/i18n/it.json
++++ b/app/assets/i18n/it.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Accetta",
+     "accepted": "Accettato",
+diff --git a/app/assets/i18n/ja.json b/app/assets/i18n/ja.json
+index 1428af3..8d9efef 100644
+--- a/app/assets/i18n/ja.json
++++ b/app/assets/i18n/ja.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "承諾",
+     "accepted": "承諾済み",
+diff --git a/app/assets/i18n/km.json b/app/assets/i18n/km.json
+index ec53f0c..f132c40 100644
+--- a/app/assets/i18n/km.json
++++ b/app/assets/i18n/km.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "ទទួល",
+     "accepted": "បានទទួល",
+diff --git a/app/assets/i18n/ko.json b/app/assets/i18n/ko.json
+index 0364837..583d8d2 100644
+--- a/app/assets/i18n/ko.json
++++ b/app/assets/i18n/ko.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "수락",
+     "accepted": "수락됨",
+diff --git a/app/assets/i18n/ky.json b/app/assets/i18n/ky.json
+index c9ef402..449ea9f 100644
+--- a/app/assets/i18n/ky.json
++++ b/app/assets/i18n/ky.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Кабыл алуу",
+     "accepted": "Кабыл алынды",
+diff --git a/app/assets/i18n/lo.json b/app/assets/i18n/lo.json
+index ff2c1b5..bac5f0a 100644
+--- a/app/assets/i18n/lo.json
++++ b/app/assets/i18n/lo.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "ຍອມຮັບ",
+     "accepted": "ຍອມຮັບແລ້ວ",
+diff --git a/app/assets/i18n/ml.json b/app/assets/i18n/ml.json
+index 48c23da..1abb670 100644
+--- a/app/assets/i18n/ml.json
++++ b/app/assets/i18n/ml.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "ലോക്കൽസെൻഡ്‌",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "സ്വീകരിക്കുക",
+     "accepted": "അംഗീകരിച്ചു",
+diff --git a/app/assets/i18n/mn.json b/app/assets/i18n/mn.json
+index aa7539c..a059a7b 100644
+--- a/app/assets/i18n/mn.json
++++ b/app/assets/i18n/mn.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Зөвшөөрөх",
+     "accepted": "Зөвшөөрсөн",
+diff --git a/app/assets/i18n/ms.json b/app/assets/i18n/ms.json
+index 4a8efbd..04fe210 100644
+--- a/app/assets/i18n/ms.json
++++ b/app/assets/i18n/ms.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Terima",
+     "accepted": "Diterima",
+diff --git a/app/assets/i18n/ne.json b/app/assets/i18n/ne.json
+index 17d44e5..5628373 100644
+--- a/app/assets/i18n/ne.json
++++ b/app/assets/i18n/ne.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "स्वीकार गर्नुहोस्",
+     "accepted": "स्वीकृत",
+diff --git a/app/assets/i18n/nl.json b/app/assets/i18n/nl.json
+index c0f0e13..3562244 100644
+--- a/app/assets/i18n/nl.json
++++ b/app/assets/i18n/nl.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Accepteren",
+     "accepted": "Geaccepteerd",
+diff --git a/app/assets/i18n/pl.json b/app/assets/i18n/pl.json
+index 73e6af9..9109861 100644
+--- a/app/assets/i18n/pl.json
++++ b/app/assets/i18n/pl.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Akceptuj",
+     "accepted": "Zaakceptowane",
+diff --git a/app/assets/i18n/pt-BR.json b/app/assets/i18n/pt-BR.json
+index 929e697..b24b5c7 100644
+--- a/app/assets/i18n/pt-BR.json
++++ b/app/assets/i18n/pt-BR.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Aceitar",
+     "accepted": "Aceito",
+diff --git a/app/assets/i18n/pt-PT.json b/app/assets/i18n/pt-PT.json
+index 1b2f17d..d838a08 100644
+--- a/app/assets/i18n/pt-PT.json
++++ b/app/assets/i18n/pt-PT.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Aceitar",
+     "accepted": "Aceito",
+diff --git a/app/assets/i18n/ro.json b/app/assets/i18n/ro.json
+index 505de92..6502b52 100644
+--- a/app/assets/i18n/ro.json
++++ b/app/assets/i18n/ro.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Acceptă",
+     "accepted": "Acceptat",
+diff --git a/app/assets/i18n/ru.json b/app/assets/i18n/ru.json
+index e426e6c..518fcb8 100644
+--- a/app/assets/i18n/ru.json
++++ b/app/assets/i18n/ru.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Принять",
+     "accepted": "Принято",
+diff --git a/app/assets/i18n/si.json b/app/assets/i18n/si.json
+index 01b1a61..593d521 100644
+--- a/app/assets/i18n/si.json
++++ b/app/assets/i18n/si.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "පිළිගන්න",
+     "accepted": "පිළිගත්",
+diff --git a/app/assets/i18n/sk.json b/app/assets/i18n/sk.json
+index b7f3b69..639f0e4 100644
+--- a/app/assets/i18n/sk.json
++++ b/app/assets/i18n/sk.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Prijať",
+     "accepted": "Prijaté",
+diff --git a/app/assets/i18n/sl.json b/app/assets/i18n/sl.json
+index fb79894..2a9d3fa 100644
+--- a/app/assets/i18n/sl.json
++++ b/app/assets/i18n/sl.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Sprejmi",
+     "accepted": "Sprejeto",
+diff --git a/app/assets/i18n/sr-Cyrl.json b/app/assets/i18n/sr-Cyrl.json
+index dda8d11..d17a55c 100644
+--- a/app/assets/i18n/sr-Cyrl.json
++++ b/app/assets/i18n/sr-Cyrl.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Прихвати",
+     "accepted": "Прихваћено",
+diff --git a/app/assets/i18n/sr.json b/app/assets/i18n/sr.json
+index e4d9ffa..6e17244 100644
+--- a/app/assets/i18n/sr.json
++++ b/app/assets/i18n/sr.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Prihvati",
+     "accepted": "Prihvaćeno",
+diff --git a/app/assets/i18n/sv.json b/app/assets/i18n/sv.json
+index c9f12c9..57b82cd 100644
+--- a/app/assets/i18n/sv.json
++++ b/app/assets/i18n/sv.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Acceptera",
+     "accepted": "Accepterad",
+diff --git a/app/assets/i18n/ta.json b/app/assets/i18n/ta.json
+index 1934745..c4ec50c 100644
+--- a/app/assets/i18n/ta.json
++++ b/app/assets/i18n/ta.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "உள்ளக",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "ஏற்றுக்கொள்",
+     "accepted": "ஏற்றுக்கொள்ளப்பட்டது",
+diff --git a/app/assets/i18n/th.json b/app/assets/i18n/th.json
+index c5d8002..a3e005d 100644
+--- a/app/assets/i18n/th.json
++++ b/app/assets/i18n/th.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "ยอมรับ",
+     "accepted": "ยอมรับแล้ว",
+diff --git a/app/assets/i18n/tr.json b/app/assets/i18n/tr.json
+index bc133a4..b0c8996 100644
+--- a/app/assets/i18n/tr.json
++++ b/app/assets/i18n/tr.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Kabul Et",
+     "accepted": "Kabul Edildi",
+diff --git a/app/assets/i18n/uk.json b/app/assets/i18n/uk.json
+index 7807cf0..76c9155 100644
+--- a/app/assets/i18n/uk.json
++++ b/app/assets/i18n/uk.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Прийняти",
+     "accepted": "Прийнято",
+diff --git a/app/assets/i18n/ur.json b/app/assets/i18n/ur.json
+index c663f0b..c988070 100644
+--- a/app/assets/i18n/ur.json
++++ b/app/assets/i18n/ur.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "قبول کریں",
+     "accepted": "قبول کر لیا",
+diff --git a/app/assets/i18n/uz.json b/app/assets/i18n/uz.json
+index 9f68dda..b846449 100644
+--- a/app/assets/i18n/uz.json
++++ b/app/assets/i18n/uz.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Qabul qilish",
+     "accepted": "Qabul qilindi",
+diff --git a/app/assets/i18n/vi.json b/app/assets/i18n/vi.json
+index ddb33a7..bedf9f4 100644
+--- a/app/assets/i18n/vi.json
++++ b/app/assets/i18n/vi.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "Đồng ý",
+     "accepted": "Đã đồng ý",
+diff --git a/app/assets/i18n/zh-CN.json b/app/assets/i18n/zh-CN.json
+index fd2c167..2fb6313 100644
+--- a/app/assets/i18n/zh-CN.json
++++ b/app/assets/i18n/zh-CN.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "接受",
+     "accepted": "已接受",
+diff --git a/app/assets/i18n/zh-HK.json b/app/assets/i18n/zh-HK.json
+index 71bdd5e..6d0423a 100644
+--- a/app/assets/i18n/zh-HK.json
++++ b/app/assets/i18n/zh-HK.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "接受",
+     "accepted": "已接受",
+diff --git a/app/assets/i18n/zh-TW.json b/app/assets/i18n/zh-TW.json
+index b793b84..228ab8b 100644
+--- a/app/assets/i18n/zh-TW.json
++++ b/app/assets/i18n/zh-TW.json
+@@ -1,5 +1,5 @@
+ {
+-  "appName": "LocalSend",
++  "appName": "Link Drop",
+   "general": {
+     "accept": "接受",
+     "accepted": "已接受",
+diff --git a/app/lib/config/theme.dart b/app/lib/config/theme.dart
+index 2185e0b..be6cdf1 100644
+--- a/app/lib/config/theme.dart
++++ b/app/lib/config/theme.dart
+@@ -4,11 +4,12 @@ import 'package:localsend_app/gen/strings.g.dart';
+ import 'package:localsend_app/model/persistence/color_mode.dart';
+ import 'package:localsend_app/provider/device_info_provider.dart';
+ import 'package:localsend_app/util/native/platform_check.dart';
++import 'package:localsend_app/util/ui/glass_page_transitions.dart';
+ import 'package:localsend_app/util/ui/dynamic_colors.dart';
+ import 'package:refena_flutter/refena_flutter.dart';
+ import 'package:yaru/yaru.dart' as yaru;
+ 
+-final _borderRadius = BorderRadius.circular(5);
++final _borderRadius = BorderRadius.circular(14);
+ 
+ ThemeData getTheme(ColorMode colorMode, Color customColor, Brightness brightness, DynamicColors? dynamicColors, {required bool isTv}) {
+   final theme = colorMode == ColorMode.yaru ? _getYaruTheme(brightness) : _getLocalSendTheme(colorMode, customColor, brightness, dynamicColors);
+@@ -17,14 +18,12 @@ ThemeData getTheme(ColorMode colorMode, Color customColor, Brightness brightness
+ 
+ ThemeData _getLocalSendTheme(ColorMode colorMode, Color customColor, Brightness brightness, DynamicColors? dynamicColors) {
+   final colorScheme = _determineColorScheme(colorMode, customColor, brightness, dynamicColors);
++  final dark = colorScheme.brightness == Brightness.dark;
++  final glass = glassFill(colorScheme);
++  final glassLine = glassBorder(colorScheme);
+ 
+-  final lightInputBorder = OutlineInputBorder(
+-    borderSide: BorderSide(color: colorScheme.secondaryContainer),
+-    borderRadius: _borderRadius,
+-  );
+-
+-  final darkInputBorder = OutlineInputBorder(
+-    borderSide: BorderSide(color: colorScheme.secondaryContainer),
++  final inputBorder = OutlineInputBorder(
++    borderSide: BorderSide(color: glassLine),
+     borderRadius: _borderRadius,
+   );
+ 
+@@ -55,27 +54,77 @@ ThemeData _getLocalSendTheme(ColorMode colorMode, Color customColor, Brightness
+     useMaterial3: true,
+     // same density on all platforms so desktop matches mobile (defaults to compact on desktop)
+     visualDensity: VisualDensity.standard,
+-    navigationBarTheme: colorScheme.brightness == Brightness.dark
+-        ? NavigationBarThemeData(
+-            iconTheme: WidgetStateProperty.all(const IconThemeData(color: Colors.white)),
+-          )
+-        : null,
++    // The animated glow behind the app (see GlassBackground) shows through every page.
++    scaffoldBackgroundColor: Colors.transparent,
++    pageTransitionsTheme: const PageTransitionsTheme(
++      builders: {
++        TargetPlatform.android: GlassPageTransitionsBuilder(),
++        TargetPlatform.iOS: GlassPageTransitionsBuilder(),
++        TargetPlatform.linux: GlassPageTransitionsBuilder(),
++        TargetPlatform.macOS: GlassPageTransitionsBuilder(),
++        TargetPlatform.windows: GlassPageTransitionsBuilder(),
++        TargetPlatform.fuchsia: GlassPageTransitionsBuilder(),
++      },
++    ),
++    appBarTheme: const AppBarTheme(
++      backgroundColor: Colors.transparent,
++      surfaceTintColor: Colors.transparent,
++      elevation: 0,
++      scrolledUnderElevation: 0,
++    ),
++    cardTheme: CardThemeData(
++      color: glass,
++      elevation: 0,
++      shadowColor: Colors.transparent,
++      surfaceTintColor: Colors.transparent,
++      shape: RoundedRectangleBorder(
++        borderRadius: BorderRadius.circular(22),
++        side: BorderSide(color: glassLine),
++      ),
++    ),
++    dialogTheme: DialogThemeData(
++      backgroundColor: dark ? const Color(0xF2161630) : const Color(0xF5FFFFFF),
++      surfaceTintColor: Colors.transparent,
++      shape: RoundedRectangleBorder(
++        borderRadius: BorderRadius.circular(26),
++        side: BorderSide(color: glassLine),
++      ),
++    ),
++    bottomSheetTheme: BottomSheetThemeData(
++      backgroundColor: dark ? const Color(0xF2161630) : const Color(0xF5FFFFFF),
++      modalBackgroundColor: dark ? const Color(0xF2161630) : const Color(0xF5FFFFFF),
++      surfaceTintColor: Colors.transparent,
++      shape: const RoundedRectangleBorder(
++        borderRadius: BorderRadius.vertical(top: Radius.circular(28)),
++      ),
++    ),
++    navigationBarTheme: NavigationBarThemeData(
++      backgroundColor: dark ? Colors.white.withValues(alpha: 0.06) : Colors.white.withValues(alpha: 0.5),
++      surfaceTintColor: Colors.transparent,
++      elevation: 0,
++      indicatorColor: colorScheme.primary.withValues(alpha: dark ? 0.35 : 0.22),
++      indicatorShape: const StadiumBorder(),
++      iconTheme: dark ? WidgetStateProperty.all(const IconThemeData(color: Colors.white)) : null,
++    ),
+     inputDecorationTheme: InputDecorationTheme(
+       filled: true,
+-      fillColor: colorScheme.secondaryContainer,
+-      border: colorScheme.brightness == Brightness.light ? lightInputBorder : darkInputBorder,
+-      focusedBorder: colorScheme.brightness == Brightness.light ? lightInputBorder : darkInputBorder,
+-      enabledBorder: colorScheme.brightness == Brightness.light ? lightInputBorder : darkInputBorder,
+-      contentPadding: const EdgeInsets.symmetric(vertical: 0, horizontal: 10),
++      fillColor: glass,
++      border: inputBorder,
++      focusedBorder: inputBorder.copyWith(borderSide: BorderSide(color: colorScheme.primary, width: 1.5)),
++      enabledBorder: inputBorder,
++      contentPadding: const EdgeInsets.symmetric(vertical: 0, horizontal: 14),
+     ),
+     elevatedButtonTheme: ElevatedButtonThemeData(
+       style: ElevatedButton.styleFrom(
+-        foregroundColor: colorScheme.brightness == Brightness.dark ? Colors.white : null,
++        foregroundColor: dark ? Colors.white : null,
++        elevation: 0,
++        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+         padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+       ),
+     ),
+     textButtonTheme: TextButtonThemeData(
+       style: TextButton.styleFrom(
++        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+         padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+       ),
+     ),
+@@ -83,6 +132,16 @@ ThemeData _getLocalSendTheme(ColorMode colorMode, Color customColor, Brightness
+   );
+ }
+ 
++/// Translucent fill of glass surfaces such as cards.
++Color glassFill(ColorScheme scheme) {
++  return scheme.brightness == Brightness.dark ? Colors.white.withValues(alpha: 0.08) : Colors.white.withValues(alpha: 0.55);
++}
++
++/// Thin light edge of glass surfaces.
++Color glassBorder(ColorScheme scheme) {
++  return scheme.brightness == Brightness.dark ? Colors.white.withValues(alpha: 0.14) : Colors.white.withValues(alpha: 0.85);
++}
++
+ Future<void> updateSystemOverlayStyle(BuildContext context) async {
+   final brightness = Theme.of(context).brightness;
+   await updateSystemOverlayStyleWithBrightness(brightness);
+@@ -119,7 +178,7 @@ Future<void> updateSystemOverlayStyleWithBrightness(Brightness brightness) async
+ extension ThemeDataExt on ThemeData {
+   /// This is the actual [cardColor] being used.
+   Color get cardColorWithElevation {
+-    return ElevationOverlay.applySurfaceTint(cardColor, colorScheme.surfaceTint, 1);
++    return colorScheme.brightness == Brightness.dark ? Colors.white.withValues(alpha: 0.06) : Colors.white.withValues(alpha: 0.5);
+   }
+ }
+ 
+@@ -129,7 +188,7 @@ extension ColorSchemeExt on ColorScheme {
+   }
+ 
+   Color? get secondaryContainerIfDark {
+-    return brightness == Brightness.dark ? secondaryContainer : null;
++    return brightness == Brightness.dark ? Colors.white.withValues(alpha: 0.09) : null;
+   }
+ 
+   Color? get onSecondaryContainerIfDark {
+@@ -168,7 +227,7 @@ ThemeData _withFocusRing(ThemeData theme) {
+ 
+ ColorScheme _determineColorScheme(ColorMode mode, Color customColor, Brightness brightness, DynamicColors? dynamicColors) {
+   final defaultColorScheme = ColorScheme.fromSeed(
+-    seedColor: Colors.teal,
++    seedColor: const Color(0xFF7C4DFF),
+     brightness: brightness,
+   );
+ 
+diff --git a/app/lib/gen/strings_ar.g.dart b/app/lib/gen/strings_ar.g.dart
+index 73c9e10..70ac5a9 100644
+--- a/app/lib/gen/strings_ar.g.dart
++++ b/app/lib/gen/strings_ar.g.dart
+@@ -40,7 +40,7 @@ class TranslationsAr extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$ar general = _Translations$general$ar._(_root);
+   @override
+diff --git a/app/lib/gen/strings_az.g.dart b/app/lib/gen/strings_az.g.dart
+index a5de587..d52c1ff 100644
+--- a/app/lib/gen/strings_az.g.dart
++++ b/app/lib/gen/strings_az.g.dart
+@@ -40,7 +40,7 @@ class TranslationsAz extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$az general = _Translations$general$az._(_root);
+   @override
+diff --git a/app/lib/gen/strings_be.g.dart b/app/lib/gen/strings_be.g.dart
+index 7a98b20..ead4964 100644
+--- a/app/lib/gen/strings_be.g.dart
++++ b/app/lib/gen/strings_be.g.dart
+@@ -40,7 +40,7 @@ class TranslationsBe extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$be general = _Translations$general$be._(_root);
+   @override
+diff --git a/app/lib/gen/strings_bg.g.dart b/app/lib/gen/strings_bg.g.dart
+index 3f3791a..c43e8b3 100644
+--- a/app/lib/gen/strings_bg.g.dart
++++ b/app/lib/gen/strings_bg.g.dart
+@@ -40,7 +40,7 @@ class TranslationsBg extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$bg general = _Translations$general$bg._(_root);
+   @override
+diff --git a/app/lib/gen/strings_bn.g.dart b/app/lib/gen/strings_bn.g.dart
+index c26ef44..8e6ebcd 100644
+--- a/app/lib/gen/strings_bn.g.dart
++++ b/app/lib/gen/strings_bn.g.dart
+@@ -40,7 +40,7 @@ class TranslationsBn extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'লোকালসেন্ড';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$bn general = _Translations$general$bn._(_root);
+   @override
+diff --git a/app/lib/gen/strings_ca.g.dart b/app/lib/gen/strings_ca.g.dart
+index dcf3ccc..026512d 100644
+--- a/app/lib/gen/strings_ca.g.dart
++++ b/app/lib/gen/strings_ca.g.dart
+@@ -40,7 +40,7 @@ class TranslationsCa extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$ca general = _Translations$general$ca._(_root);
+   @override
+diff --git a/app/lib/gen/strings_cs.g.dart b/app/lib/gen/strings_cs.g.dart
+index 8bf52ab..39f9e54 100644
+--- a/app/lib/gen/strings_cs.g.dart
++++ b/app/lib/gen/strings_cs.g.dart
+@@ -40,7 +40,7 @@ class TranslationsCs extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$cs general = _Translations$general$cs._(_root);
+   @override
+diff --git a/app/lib/gen/strings_da.g.dart b/app/lib/gen/strings_da.g.dart
+index 0d7f027..180528d 100644
+--- a/app/lib/gen/strings_da.g.dart
++++ b/app/lib/gen/strings_da.g.dart
+@@ -40,7 +40,7 @@ class TranslationsDa extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$da general = _Translations$general$da._(_root);
+   @override
+diff --git a/app/lib/gen/strings_de.g.dart b/app/lib/gen/strings_de.g.dart
+index d07dec7..9c60c1b 100644
+--- a/app/lib/gen/strings_de.g.dart
++++ b/app/lib/gen/strings_de.g.dart
+@@ -40,7 +40,7 @@ class TranslationsDe extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$de general = _Translations$general$de._(_root);
+   @override
+diff --git a/app/lib/gen/strings_el.g.dart b/app/lib/gen/strings_el.g.dart
+index 7731609..a36ce25 100644
+--- a/app/lib/gen/strings_el.g.dart
++++ b/app/lib/gen/strings_el.g.dart
+@@ -40,7 +40,7 @@ class TranslationsEl extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$el general = _Translations$general$el._(_root);
+   @override
+diff --git a/app/lib/gen/strings_en.g.dart b/app/lib/gen/strings_en.g.dart
+index efecd41..1dd6d96 100644
+--- a/app/lib/gen/strings_en.g.dart
++++ b/app/lib/gen/strings_en.g.dart
+@@ -44,7 +44,7 @@ class Translations with BaseTranslations<AppLocale, Translations> {
+   // Translations
+ 
+   /// en: 'LocalSend'
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+ 
+   late final Translations$general$en general = Translations$general$en.internal(_root);
+   late final Translations$receiveTab$en receiveTab = Translations$receiveTab$en.internal(_root);
+diff --git a/app/lib/gen/strings_en_IN.g.dart b/app/lib/gen/strings_en_IN.g.dart
+index bda0d05..5502294 100644
+--- a/app/lib/gen/strings_en_IN.g.dart
++++ b/app/lib/gen/strings_en_IN.g.dart
+@@ -40,7 +40,7 @@ class TranslationsEnIn extends Translations with BaseTranslations<AppLocale, Tra
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$en_IN general = _Translations$general$en_IN._(_root);
+   @override
+diff --git a/app/lib/gen/strings_es_ES.g.dart b/app/lib/gen/strings_es_ES.g.dart
+index 3ad32ed..71ae6d0 100644
+--- a/app/lib/gen/strings_es_ES.g.dart
++++ b/app/lib/gen/strings_es_ES.g.dart
+@@ -40,7 +40,7 @@ class TranslationsEsEs extends Translations with BaseTranslations<AppLocale, Tra
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$es_ES general = _Translations$general$es_ES._(_root);
+   @override
+diff --git a/app/lib/gen/strings_et.g.dart b/app/lib/gen/strings_et.g.dart
+index d638358..3c4b869 100644
+--- a/app/lib/gen/strings_et.g.dart
++++ b/app/lib/gen/strings_et.g.dart
+@@ -40,7 +40,7 @@ class TranslationsEt extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$et general = _Translations$general$et._(_root);
+   @override
+diff --git a/app/lib/gen/strings_eu.g.dart b/app/lib/gen/strings_eu.g.dart
+index e36188c..c1f71d8 100644
+--- a/app/lib/gen/strings_eu.g.dart
++++ b/app/lib/gen/strings_eu.g.dart
+@@ -40,7 +40,7 @@ class TranslationsEu extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$eu general = _Translations$general$eu._(_root);
+   @override
+diff --git a/app/lib/gen/strings_fa.g.dart b/app/lib/gen/strings_fa.g.dart
+index 6834131..79014dc 100644
+--- a/app/lib/gen/strings_fa.g.dart
++++ b/app/lib/gen/strings_fa.g.dart
+@@ -40,7 +40,7 @@ class TranslationsFa extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'لوکال‌سند';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$fa general = _Translations$general$fa._(_root);
+   @override
+diff --git a/app/lib/gen/strings_fi.g.dart b/app/lib/gen/strings_fi.g.dart
+index 9221606..29fe9f7 100644
+--- a/app/lib/gen/strings_fi.g.dart
++++ b/app/lib/gen/strings_fi.g.dart
+@@ -40,7 +40,7 @@ class TranslationsFi extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$fi general = _Translations$general$fi._(_root);
+   @override
+diff --git a/app/lib/gen/strings_fil_PH.g.dart b/app/lib/gen/strings_fil_PH.g.dart
+index 5f0dbb7..e14a3a7 100644
+--- a/app/lib/gen/strings_fil_PH.g.dart
++++ b/app/lib/gen/strings_fil_PH.g.dart
+@@ -40,7 +40,7 @@ class TranslationsFilPh extends Translations with BaseTranslations<AppLocale, Tr
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$fil_PH general = _Translations$general$fil_PH._(_root);
+   @override
+diff --git a/app/lib/gen/strings_fr.g.dart b/app/lib/gen/strings_fr.g.dart
+index dbf341b..541cf46 100644
+--- a/app/lib/gen/strings_fr.g.dart
++++ b/app/lib/gen/strings_fr.g.dart
+@@ -40,7 +40,7 @@ class TranslationsFr extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$fr general = _Translations$general$fr._(_root);
+   @override
+diff --git a/app/lib/gen/strings_ga.g.dart b/app/lib/gen/strings_ga.g.dart
+index becb5fd..34fcee5 100644
+--- a/app/lib/gen/strings_ga.g.dart
++++ b/app/lib/gen/strings_ga.g.dart
+@@ -40,7 +40,7 @@ class TranslationsGa extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$ga general = _Translations$general$ga._(_root);
+   @override
+diff --git a/app/lib/gen/strings_gl.g.dart b/app/lib/gen/strings_gl.g.dart
+index c5c17b0..8c425a4 100644
+--- a/app/lib/gen/strings_gl.g.dart
++++ b/app/lib/gen/strings_gl.g.dart
+@@ -40,7 +40,7 @@ class TranslationsGl extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$gl general = _Translations$general$gl._(_root);
+   @override
+diff --git a/app/lib/gen/strings_gu.g.dart b/app/lib/gen/strings_gu.g.dart
+index 796d999..14efea0 100644
+--- a/app/lib/gen/strings_gu.g.dart
++++ b/app/lib/gen/strings_gu.g.dart
+@@ -40,7 +40,7 @@ class TranslationsGu extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$gu general = _Translations$general$gu._(_root);
+   @override
+diff --git a/app/lib/gen/strings_he.g.dart b/app/lib/gen/strings_he.g.dart
+index c6631a1..ab193d3 100644
+--- a/app/lib/gen/strings_he.g.dart
++++ b/app/lib/gen/strings_he.g.dart
+@@ -40,7 +40,7 @@ class TranslationsHe extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$he general = _Translations$general$he._(_root);
+   @override
+diff --git a/app/lib/gen/strings_hi.g.dart b/app/lib/gen/strings_hi.g.dart
+index 95f4e53..f46229b 100644
+--- a/app/lib/gen/strings_hi.g.dart
++++ b/app/lib/gen/strings_hi.g.dart
+@@ -40,7 +40,7 @@ class TranslationsHi extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'स्थानीय भेजें (फाइल भेजो)';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$hi general = _Translations$general$hi._(_root);
+   @override
+diff --git a/app/lib/gen/strings_hu.g.dart b/app/lib/gen/strings_hu.g.dart
+index da22c3a..7dcaff8 100644
+--- a/app/lib/gen/strings_hu.g.dart
++++ b/app/lib/gen/strings_hu.g.dart
+@@ -40,7 +40,7 @@ class TranslationsHu extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$hu general = _Translations$general$hu._(_root);
+   @override
+diff --git a/app/lib/gen/strings_hy.g.dart b/app/lib/gen/strings_hy.g.dart
+index 25d938d..fc0286b 100644
+--- a/app/lib/gen/strings_hy.g.dart
++++ b/app/lib/gen/strings_hy.g.dart
+@@ -40,7 +40,7 @@ class TranslationsHy extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$hy general = _Translations$general$hy._(_root);
+   @override
+diff --git a/app/lib/gen/strings_id.g.dart b/app/lib/gen/strings_id.g.dart
+index addb2a7..6a18f55 100644
+--- a/app/lib/gen/strings_id.g.dart
++++ b/app/lib/gen/strings_id.g.dart
+@@ -40,7 +40,7 @@ class TranslationsId extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$id general = _Translations$general$id._(_root);
+   @override
+diff --git a/app/lib/gen/strings_it.g.dart b/app/lib/gen/strings_it.g.dart
+index 5f2e6ca..c249ebd 100644
+--- a/app/lib/gen/strings_it.g.dart
++++ b/app/lib/gen/strings_it.g.dart
+@@ -40,7 +40,7 @@ class TranslationsIt extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$it general = _Translations$general$it._(_root);
+   @override
+diff --git a/app/lib/gen/strings_ja.g.dart b/app/lib/gen/strings_ja.g.dart
+index ca00b05..dad1fa6 100644
+--- a/app/lib/gen/strings_ja.g.dart
++++ b/app/lib/gen/strings_ja.g.dart
+@@ -40,7 +40,7 @@ class TranslationsJa extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$ja general = _Translations$general$ja._(_root);
+   @override
+diff --git a/app/lib/gen/strings_km.g.dart b/app/lib/gen/strings_km.g.dart
+index 82452bb..ac8f975 100644
+--- a/app/lib/gen/strings_km.g.dart
++++ b/app/lib/gen/strings_km.g.dart
+@@ -40,7 +40,7 @@ class TranslationsKm extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$km general = _Translations$general$km._(_root);
+   @override
+diff --git a/app/lib/gen/strings_ko.g.dart b/app/lib/gen/strings_ko.g.dart
+index 1f832c2..185ade8 100644
+--- a/app/lib/gen/strings_ko.g.dart
++++ b/app/lib/gen/strings_ko.g.dart
+@@ -40,7 +40,7 @@ class TranslationsKo extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$ko general = _Translations$general$ko._(_root);
+   @override
+diff --git a/app/lib/gen/strings_ky.g.dart b/app/lib/gen/strings_ky.g.dart
+index 872646c..6cf2e3d 100644
+--- a/app/lib/gen/strings_ky.g.dart
++++ b/app/lib/gen/strings_ky.g.dart
+@@ -40,7 +40,7 @@ class TranslationsKy extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$ky general = _Translations$general$ky._(_root);
+   @override
+diff --git a/app/lib/gen/strings_lo.g.dart b/app/lib/gen/strings_lo.g.dart
+index 4690337..0bc9ef3 100644
+--- a/app/lib/gen/strings_lo.g.dart
++++ b/app/lib/gen/strings_lo.g.dart
+@@ -40,7 +40,7 @@ class TranslationsLo extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$lo general = _Translations$general$lo._(_root);
+   @override
+diff --git a/app/lib/gen/strings_ml.g.dart b/app/lib/gen/strings_ml.g.dart
+index 21c4be6..c6c36b1 100644
+--- a/app/lib/gen/strings_ml.g.dart
++++ b/app/lib/gen/strings_ml.g.dart
+@@ -40,7 +40,7 @@ class TranslationsMl extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'ലോക്കൽസെൻഡ്‌';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$ml general = _Translations$general$ml._(_root);
+   @override
+diff --git a/app/lib/gen/strings_mn.g.dart b/app/lib/gen/strings_mn.g.dart
+index 6f99f3a..5af758f 100644
+--- a/app/lib/gen/strings_mn.g.dart
++++ b/app/lib/gen/strings_mn.g.dart
+@@ -40,7 +40,7 @@ class TranslationsMn extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$mn general = _Translations$general$mn._(_root);
+   @override
+diff --git a/app/lib/gen/strings_ms.g.dart b/app/lib/gen/strings_ms.g.dart
+index ddbfa89..cccc3de 100644
+--- a/app/lib/gen/strings_ms.g.dart
++++ b/app/lib/gen/strings_ms.g.dart
+@@ -40,7 +40,7 @@ class TranslationsMs extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$ms general = _Translations$general$ms._(_root);
+   @override
+diff --git a/app/lib/gen/strings_ne.g.dart b/app/lib/gen/strings_ne.g.dart
+index fa6c2c2..2addd77 100644
+--- a/app/lib/gen/strings_ne.g.dart
++++ b/app/lib/gen/strings_ne.g.dart
+@@ -40,7 +40,7 @@ class TranslationsNe extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$ne general = _Translations$general$ne._(_root);
+   @override
+diff --git a/app/lib/gen/strings_nl.g.dart b/app/lib/gen/strings_nl.g.dart
+index 288bb23..399afd6 100644
+--- a/app/lib/gen/strings_nl.g.dart
++++ b/app/lib/gen/strings_nl.g.dart
+@@ -40,7 +40,7 @@ class TranslationsNl extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$nl general = _Translations$general$nl._(_root);
+   @override
+diff --git a/app/lib/gen/strings_pl.g.dart b/app/lib/gen/strings_pl.g.dart
+index ca976ba..afc1e9d 100644
+--- a/app/lib/gen/strings_pl.g.dart
++++ b/app/lib/gen/strings_pl.g.dart
+@@ -40,7 +40,7 @@ class TranslationsPl extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$pl general = _Translations$general$pl._(_root);
+   @override
+diff --git a/app/lib/gen/strings_pt_BR.g.dart b/app/lib/gen/strings_pt_BR.g.dart
+index fd3d71b..c57c212 100644
+--- a/app/lib/gen/strings_pt_BR.g.dart
++++ b/app/lib/gen/strings_pt_BR.g.dart
+@@ -40,7 +40,7 @@ class TranslationsPtBr extends Translations with BaseTranslations<AppLocale, Tra
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final Translations$general$pt_BR general = Translations$general$pt_BR.internal(_root);
+   @override
+diff --git a/app/lib/gen/strings_pt_PT.g.dart b/app/lib/gen/strings_pt_PT.g.dart
+index 769e9f1..8a434dc 100644
+--- a/app/lib/gen/strings_pt_PT.g.dart
++++ b/app/lib/gen/strings_pt_PT.g.dart
+@@ -40,7 +40,7 @@ class TranslationsPtPt extends Translations with BaseTranslations<AppLocale, Tra
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final Translations$general$pt_PT general = Translations$general$pt_PT.internal(_root);
+   @override
+diff --git a/app/lib/gen/strings_ro.g.dart b/app/lib/gen/strings_ro.g.dart
+index 6835c1f..9e863fa 100644
+--- a/app/lib/gen/strings_ro.g.dart
++++ b/app/lib/gen/strings_ro.g.dart
+@@ -40,7 +40,7 @@ class TranslationsRo extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$ro general = _Translations$general$ro._(_root);
+   @override
+diff --git a/app/lib/gen/strings_ru.g.dart b/app/lib/gen/strings_ru.g.dart
+index b324142..e0bec07 100644
+--- a/app/lib/gen/strings_ru.g.dart
++++ b/app/lib/gen/strings_ru.g.dart
+@@ -40,7 +40,7 @@ class TranslationsRu extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$ru general = _Translations$general$ru._(_root);
+   @override
+diff --git a/app/lib/gen/strings_si.g.dart b/app/lib/gen/strings_si.g.dart
+index 26297ae..5e5b657 100644
+--- a/app/lib/gen/strings_si.g.dart
++++ b/app/lib/gen/strings_si.g.dart
+@@ -40,7 +40,7 @@ class TranslationsSi extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$si general = _Translations$general$si._(_root);
+   @override
+diff --git a/app/lib/gen/strings_sk.g.dart b/app/lib/gen/strings_sk.g.dart
+index 19e1be4..0297353 100644
+--- a/app/lib/gen/strings_sk.g.dart
++++ b/app/lib/gen/strings_sk.g.dart
+@@ -40,7 +40,7 @@ class TranslationsSk extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$sk general = _Translations$general$sk._(_root);
+   @override
+diff --git a/app/lib/gen/strings_sl.g.dart b/app/lib/gen/strings_sl.g.dart
+index 8f24809..ca21896 100644
+--- a/app/lib/gen/strings_sl.g.dart
++++ b/app/lib/gen/strings_sl.g.dart
+@@ -40,7 +40,7 @@ class TranslationsSl extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$sl general = _Translations$general$sl._(_root);
+   @override
+diff --git a/app/lib/gen/strings_sr.g.dart b/app/lib/gen/strings_sr.g.dart
+index 5536ee1..8d2e869 100644
+--- a/app/lib/gen/strings_sr.g.dart
++++ b/app/lib/gen/strings_sr.g.dart
+@@ -40,7 +40,7 @@ class TranslationsSr extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final Translations$general$sr general = Translations$general$sr.internal(_root);
+   @override
+diff --git a/app/lib/gen/strings_sr_Cyrl.g.dart b/app/lib/gen/strings_sr_Cyrl.g.dart
+index 916dd89..7f8ff93 100644
+--- a/app/lib/gen/strings_sr_Cyrl.g.dart
++++ b/app/lib/gen/strings_sr_Cyrl.g.dart
+@@ -41,7 +41,7 @@ class TranslationsSrCyrl extends TranslationsSr with BaseTranslations<AppLocale,
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$sr_Cyrl general = _Translations$general$sr_Cyrl._(_root);
+   @override
+diff --git a/app/lib/gen/strings_sv.g.dart b/app/lib/gen/strings_sv.g.dart
+index a922fc1..f93d850 100644
+--- a/app/lib/gen/strings_sv.g.dart
++++ b/app/lib/gen/strings_sv.g.dart
+@@ -40,7 +40,7 @@ class TranslationsSv extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$sv general = _Translations$general$sv._(_root);
+   @override
+diff --git a/app/lib/gen/strings_ta.g.dart b/app/lib/gen/strings_ta.g.dart
+index 59c69e2..26e4f4f 100644
+--- a/app/lib/gen/strings_ta.g.dart
++++ b/app/lib/gen/strings_ta.g.dart
+@@ -40,7 +40,7 @@ class TranslationsTa extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'உள்ளக';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$ta general = _Translations$general$ta._(_root);
+   @override
+diff --git a/app/lib/gen/strings_th.g.dart b/app/lib/gen/strings_th.g.dart
+index eacdb36..dc1bef6 100644
+--- a/app/lib/gen/strings_th.g.dart
++++ b/app/lib/gen/strings_th.g.dart
+@@ -40,7 +40,7 @@ class TranslationsTh extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$th general = _Translations$general$th._(_root);
+   @override
+diff --git a/app/lib/gen/strings_tr.g.dart b/app/lib/gen/strings_tr.g.dart
+index 02b371b..103e8d0 100644
+--- a/app/lib/gen/strings_tr.g.dart
++++ b/app/lib/gen/strings_tr.g.dart
+@@ -40,7 +40,7 @@ class TranslationsTr extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$tr general = _Translations$general$tr._(_root);
+   @override
+diff --git a/app/lib/gen/strings_uk.g.dart b/app/lib/gen/strings_uk.g.dart
+index b5dd315..916a8eb 100644
+--- a/app/lib/gen/strings_uk.g.dart
++++ b/app/lib/gen/strings_uk.g.dart
+@@ -40,7 +40,7 @@ class TranslationsUk extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$uk general = _Translations$general$uk._(_root);
+   @override
+diff --git a/app/lib/gen/strings_ur.g.dart b/app/lib/gen/strings_ur.g.dart
+index 1f6360d..ce950ce 100644
+--- a/app/lib/gen/strings_ur.g.dart
++++ b/app/lib/gen/strings_ur.g.dart
+@@ -40,7 +40,7 @@ class TranslationsUr extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$ur general = _Translations$general$ur._(_root);
+   @override
+diff --git a/app/lib/gen/strings_uz.g.dart b/app/lib/gen/strings_uz.g.dart
+index 621ed9f..b5ef783 100644
+--- a/app/lib/gen/strings_uz.g.dart
++++ b/app/lib/gen/strings_uz.g.dart
+@@ -40,7 +40,7 @@ class TranslationsUz extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$uz general = _Translations$general$uz._(_root);
+   @override
+diff --git a/app/lib/gen/strings_vi.g.dart b/app/lib/gen/strings_vi.g.dart
+index d9da04f..b55eee2 100644
+--- a/app/lib/gen/strings_vi.g.dart
++++ b/app/lib/gen/strings_vi.g.dart
+@@ -40,7 +40,7 @@ class TranslationsVi extends Translations with BaseTranslations<AppLocale, Trans
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final _Translations$general$vi general = _Translations$general$vi._(_root);
+   @override
+diff --git a/app/lib/gen/strings_zh_CN.g.dart b/app/lib/gen/strings_zh_CN.g.dart
+index 290349f..6c495d1 100644
+--- a/app/lib/gen/strings_zh_CN.g.dart
++++ b/app/lib/gen/strings_zh_CN.g.dart
+@@ -40,7 +40,7 @@ class TranslationsZhCn extends Translations with BaseTranslations<AppLocale, Tra
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final Translations$general$zh_CN general = Translations$general$zh_CN.internal(_root);
+   @override
+diff --git a/app/lib/gen/strings_zh_HK.g.dart b/app/lib/gen/strings_zh_HK.g.dart
+index c3f76ec..bce9ee1 100644
+--- a/app/lib/gen/strings_zh_HK.g.dart
++++ b/app/lib/gen/strings_zh_HK.g.dart
+@@ -40,7 +40,7 @@ class TranslationsZhHk extends Translations with BaseTranslations<AppLocale, Tra
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final Translations$general$zh_HK general = Translations$general$zh_HK.internal(_root);
+   @override
+diff --git a/app/lib/gen/strings_zh_TW.g.dart b/app/lib/gen/strings_zh_TW.g.dart
+index e30b410..fffd316 100644
+--- a/app/lib/gen/strings_zh_TW.g.dart
++++ b/app/lib/gen/strings_zh_TW.g.dart
+@@ -40,7 +40,7 @@ class TranslationsZhTw extends Translations with BaseTranslations<AppLocale, Tra
+ 
+   // Translations
+   @override
+-  String get appName => 'LocalSend';
++  String get appName => 'Link Drop';
+   @override
+   late final Translations$general$zh_TW general = Translations$general$zh_TW.internal(_root);
+   @override
+diff --git a/app/lib/main.dart b/app/lib/main.dart
+index 1cfe814..a295e06 100644
+--- a/app/lib/main.dart
++++ b/app/lib/main.dart
+@@ -12,6 +12,7 @@ import 'package:localsend_app/provider/settings_provider.dart';
+ import 'package:localsend_app/provider/tv_provider.dart';
+ import 'package:localsend_app/util/native/platform_check.dart';
+ import 'package:localsend_app/util/ui/dynamic_colors.dart';
++import 'package:localsend_app/widget/glass_background.dart';
+ import 'package:localsend_app/widget/tv_text_field_shortcuts.dart';
+ import 'package:localsend_app/widget/watcher/life_cycle_watcher.dart';
+ import 'package:localsend_app/widget/watcher/shortcut_watcher.dart';
+@@ -95,7 +96,7 @@ class LocalSendApp extends StatelessWidget {
+               theme: getTheme(colorMode, customColor, Brightness.light, dynamicColors, isTv: isTv),
+               darkTheme: getTheme(colorMode, customColor, Brightness.dark, dynamicColors, isTv: isTv),
+               themeMode: colorMode == ColorMode.oled ? ThemeMode.dark : themeMode,
+-              builder: (context, child) => WindowBrightnessWatcher(child: TvTextFieldShortcuts(child: child!)),
++              builder: (context, child) => GlassBackground(child: WindowBrightnessWatcher(child: TvTextFieldShortcuts(child: child!))),
+               navigatorKey: context.read(navigationProvider).key,
+               home: RouterinoHome(
+                 builder: () => const HomePage(
+diff --git a/app/lib/pages/about/about_page.dart b/app/lib/pages/about/about_page.dart
+index 00a23e6..582025e 100644
+--- a/app/lib/pages/about/about_page.dart
++++ b/app/lib/pages/about/about_page.dart
+@@ -1,28 +1,17 @@
+-import 'package:collection/collection.dart';
+-import 'package:flutter/gestures.dart';
+ import 'package:flutter/material.dart';
+ import 'package:localsend_app/gen/strings.g.dart';
+ import 'package:localsend_app/pages/debug/debug_page.dart';
+-import 'package:localsend_app/util/i18n.dart';
++import 'package:localsend_app/widget/fade_slide_in.dart';
+ import 'package:localsend_app/widget/local_send_logo.dart';
+ import 'package:localsend_app/widget/responsive_list_view.dart';
+ import 'package:routerino/routerino.dart';
+ import 'package:url_launcher/url_launcher.dart';
+ 
+-part 'contributors.dart';
+-
+-part 'packagers.dart';
+-
+-part 'translators.dart';
+-
+-final _translatorWithGithubRegex = RegExp(r'(.+) \(@([\w\-_]+)\)');
+-
+ class AboutPage extends StatelessWidget {
+   const AboutPage();
+ 
+   @override
+   Widget build(BuildContext context) {
+-    final primaryColor = Theme.of(context).colorScheme.primary;
+     return Scaffold(
+       appBar: AppBar(
+         title: Text(t.aboutPage.title),
+@@ -31,147 +20,49 @@ class AboutPage extends StatelessWidget {
+         padding: const EdgeInsets.symmetric(horizontal: 15),
+         children: [
+           const SizedBox(height: 20),
+-          const LocalSendLogo(withText: true),
+-          Text(
+-            '© ${DateTime.now().year} Tien Nam Do',
+-            textAlign: TextAlign.center,
+-          ),
++          const FadeSlideIn(child: LocalSendLogo(withText: true)),
+           const SizedBox(height: 10),
+-          Center(
+-            child: TextButton(
+-              onPressed: () async {
+-                await launchUrl(Uri.parse('https://localsend.org'));
+-              },
+-              child: const Text('localsend.org'),
++          const FadeSlideIn(
++            delay: Duration(milliseconds: 120),
++            child: Text(
++              'Based on LocalSend · Apache License 2.0',
++              textAlign: TextAlign.center,
+             ),
+           ),
+-          const SizedBox(height: 10),
+-          Text(t.aboutPage.description.join('\n\n')),
+           const SizedBox(height: 20),
+-          Text(t.aboutPage.author, style: const TextStyle(fontWeight: FontWeight.bold)),
+-          Text.rich(
+-            _buildContributor(
+-              label: 'Tien Nam Do (@Tienisto)',
+-              primaryColor: primaryColor,
++          const FadeSlideIn(
++            delay: Duration(milliseconds: 200),
++            child: Text(
++              'Send files and messages to nearby devices over your local network. Fast, private, no internet needed.',
++              textAlign: TextAlign.center,
+             ),
+           ),
+           const SizedBox(height: 20),
+-          Text(t.aboutPage.contributors, style: const TextStyle(fontWeight: FontWeight.bold)),
+-          ..._contributors.map((contributor) {
+-            return Text.rich(
+-              _buildContributor(
+-                label: contributor,
+-                primaryColor: primaryColor,
+-              ),
+-            );
+-          }),
+-          const SizedBox(height: 20),
+-          Text(t.aboutPage.packagers, style: const TextStyle(fontWeight: FontWeight.bold)),
+-          Table(
+-            columnWidths: const {
+-              0: IntrinsicColumnWidth(),
+-              1: FlexColumnWidth(),
+-            },
+-            children: [
+-              ..._packagers.entries.map(
+-                (e) => TableRow(
+-                  children: [
+-                    Padding(
+-                      padding: const EdgeInsets.only(right: 10),
+-                      child: Text(e.key),
+-                    ),
+-                    Text.rich(
+-                      TextSpan(
+-                        children: e.value.mapIndexed(
+-                          (index, translator) {
+-                            return _buildContributor(
+-                              label: translator,
+-                              primaryColor: primaryColor,
+-                              newLine: index != 0,
+-                            );
+-                          },
+-                        ).toList(),
+-                      ),
+-                    ),
+-                  ],
++          FadeSlideIn(
++            delay: const Duration(milliseconds: 280),
++            child: Column(
++              crossAxisAlignment: CrossAxisAlignment.start,
++              children: [
++                TextButton(
++                  onPressed: () async {
++                    await launchUrl(Uri.parse('https://www.apache.org/licenses/LICENSE-2.0'));
++                  },
++                  child: const Text('Apache License 2.0'),
+                 ),
+-              ),
+-            ],
+-          ),
+-          const SizedBox(height: 20),
+-          Text(t.aboutPage.translators, style: const TextStyle(fontWeight: FontWeight.bold)),
+-          Table(
+-            columnWidths: const {
+-              0: IntrinsicColumnWidth(),
+-              1: FlexColumnWidth(),
+-            },
+-            children: [
+-              ..._translators.entries.map(
+-                (e) => TableRow(
+-                  children: [
+-                    Padding(
+-                      padding: const EdgeInsets.only(right: 10),
+-                      child: Text(e.key.getLocaleName()),
+-                    ),
+-                    Text.rich(
+-                      TextSpan(
+-                        children: e.value.mapIndexed(
+-                          (index, translator) {
+-                            return _buildContributor(
+-                              label: translator,
+-                              primaryColor: primaryColor,
+-                              newLine: index != 0,
+-                            );
+-                          },
+-                        ).toList(),
+-                      ),
+-                    ),
+-                  ],
++                TextButton(
++                  onPressed: () async {
++                    await context.push(() => const LicensePage());
++                  },
++                  child: const Text('License Notices'),
+                 ),
+-              ),
+-            ],
+-          ),
+-          const SizedBox(height: 20),
+-          Column(
+-            crossAxisAlignment: CrossAxisAlignment.start,
+-            children: [
+-              TextButton(
+-                onPressed: () async {
+-                  await launchUrl(Uri.parse('https://localsend.org'));
+-                },
+-                child: const Text('Homepage'),
+-              ),
+-              TextButton(
+-                onPressed: () async {
+-                  await launchUrl(Uri.parse('https://github.com/localsend/localsend'), mode: LaunchMode.externalApplication);
+-                },
+-                child: const Text('Source Code (Github)'),
+-              ),
+-              TextButton(
+-                onPressed: () async {
+-                  await launchUrl(Uri.parse('https://codeberg.org/localsend/localsend'), mode: LaunchMode.externalApplication);
+-                },
+-                child: const Text('Source Code (Codeberg)'),
+-              ),
+-              TextButton(
+-                onPressed: () async {
+-                  await launchUrl(Uri.parse('https://www.apache.org/licenses/LICENSE-2.0'));
+-                },
+-                child: const Text('Apache License 2.0'),
+-              ),
+-              TextButton(
+-                onPressed: () async {
+-                  await context.push(() => const LicensePage());
+-                },
+-                child: const Text('License Notices'),
+-              ),
+-              TextButton(
+-                onPressed: () async {
+-                  await context.push(() => const DebugPage());
+-                },
+-                child: const Text('Debugging'),
+-              ),
+-            ],
++                TextButton(
++                  onPressed: () async {
++                    await context.push(() => const DebugPage());
++                  },
++                  child: const Text('Debugging'),
++                ),
++              ],
++            ),
+           ),
+           const SizedBox(height: 50),
+         ],
+@@ -179,44 +70,3 @@ class AboutPage extends StatelessWidget {
+     );
+   }
+ }
+-
+-/// Displays the contributor name and links to their github profile.
+-InlineSpan _buildContributor({required String label, required Color primaryColor, bool newLine = false}) {
+-  final newLineStr = newLine ? '\n' : '';
+-
+-  if (label.startsWith('@')) {
+-    // Only github name
+-    return TextSpan(
+-      text: '$newLineStr$label',
+-      style: TextStyle(color: primaryColor),
+-      recognizer: TapGestureRecognizer()
+-        ..onTap = () async {
+-          await launchUrl(Uri.parse('https://github.com/${label.substring(1)}'), mode: LaunchMode.externalApplication);
+-        },
+-    );
+-  }
+-
+-  final match = _translatorWithGithubRegex.firstMatch(label);
+-  if (match != null) {
+-    // Full name and github name
+-    final fullName = match.group(1)!;
+-    final githubName = match.group(2)!;
+-    return TextSpan(
+-      children: [
+-        TextSpan(text: '$newLineStr$fullName'),
+-        const TextSpan(text: ' '),
+-        TextSpan(
+-          text: '@$githubName',
+-          style: TextStyle(color: primaryColor),
+-          recognizer: TapGestureRecognizer()
+-            ..onTap = () async {
+-              await launchUrl(Uri.parse('https://github.com/$githubName'), mode: LaunchMode.externalApplication);
+-            },
+-        ),
+-      ],
+-    );
+-  }
+-
+-  // Only full name
+-  return TextSpan(text: '$newLineStr$label');
+-}
+diff --git a/app/lib/pages/home_page.dart b/app/lib/pages/home_page.dart
+index 834862d..e272b4e 100644
+--- a/app/lib/pages/home_page.dart
++++ b/app/lib/pages/home_page.dart
+@@ -1,4 +1,5 @@
+ import 'dart:io';
++import 'dart:ui' show ImageFilter;
+ 
+ import 'package:desktop_drop/desktop_drop.dart';
+ import 'package:flutter/material.dart';
+@@ -123,7 +124,7 @@ class _HomePageState extends State<HomePage> with Refena {
+                               children: [
+                                 SizedBox(height: 20),
+                                 Text(
+-                                  'LocalSend',
++                                  'Link Drop',
+                                   style: TextStyle(fontSize: 32, fontWeight: FontWeight.bold),
+                                   textAlign: TextAlign.center,
+                                 ),
+@@ -172,12 +173,17 @@ class _HomePageState extends State<HomePage> with Refena {
+               ),
+             ),
+             bottomNavigationBar: sizingInformation.isMobile
+-                ? NavigationBar(
+-                    selectedIndex: vm.currentTab.index,
+-                    onDestinationSelected: (index) => vm.changeTab(HomeTab.values[index]),
+-                    destinations: HomeTab.values.map((tab) {
+-                      return NavigationDestination(icon: Icon(tab.icon), label: tab.label);
+-                    }).toList(),
++                ? ClipRect(
++                    child: BackdropFilter(
++                      filter: ImageFilter.blur(sigmaX: 24, sigmaY: 24),
++                      child: NavigationBar(
++                        selectedIndex: vm.currentTab.index,
++                        onDestinationSelected: (index) => vm.changeTab(HomeTab.values[index]),
++                        destinations: HomeTab.values.map((tab) {
++                          return NavigationDestination(icon: Icon(tab.icon), label: tab.label);
++                        }).toList(),
++                      ),
++                    ),
+                   )
+                 : null,
+           );
+diff --git a/app/lib/pages/home_page_controller.dart b/app/lib/pages/home_page_controller.dart
+index 6fd6ad0..37a8eec 100644
+--- a/app/lib/pages/home_page_controller.dart
++++ b/app/lib/pages/home_page_controller.dart
+@@ -36,7 +36,16 @@ class ChangeTabAction extends ReduxAction<HomePageController, HomePageVm> {
+ 
+   @override
+   HomePageVm reduce() {
+-    state.controller.jumpToPage(tab.index);
++    if (state.controller.hasClients) {
++      // ignore: discarded_futures
++      state.controller.animateToPage(
++        tab.index,
++        duration: const Duration(milliseconds: 380),
++        curve: Curves.easeOutCubic,
++      );
++    } else {
++      state.controller.jumpToPage(tab.index);
++    }
+     return HomePageVm(
+       controller: state.controller,
+       currentTab: tab,
+diff --git a/app/lib/pages/tabs/settings_tab.dart b/app/lib/pages/tabs/settings_tab.dart
+index 9090be8..a3bf641 100644
+--- a/app/lib/pages/tabs/settings_tab.dart
++++ b/app/lib/pages/tabs/settings_tab.dart
+@@ -5,7 +5,7 @@ import 'package:localsend_app/gen/strings.g.dart';
+ import 'package:localsend_app/model/persistence/color_mode.dart';
+ import 'package:localsend_app/pages/about/about_page.dart';
+ import 'package:localsend_app/pages/changelog_page.dart';
+-import 'package:localsend_app/pages/donation/donation_page.dart';
++import 'package:localsend_app/widget/fade_slide_in.dart';
+ import 'package:localsend_app/pages/settings/network_interfaces_page.dart';
+ import 'package:localsend_app/pages/tabs/settings_tab_controller.dart';
+ import 'package:localsend_app/provider/network/server/server_provider.dart';
+@@ -548,23 +548,6 @@ class SettingsTab extends StatelessWidget {
+                     await context.push(() => const AboutPage());
+                   },
+                 ),
+-                _ButtonEntry(
+-                  label: t.settingsTab.other.support,
+-                  buttonLabel: t.settingsTab.other.donate,
+-                  onTap: () async {
+-                    await context.push(() => const DonationPage());
+-                  },
+-                ),
+-                _ButtonEntry(
+-                  label: t.settingsTab.other.privacyPolicy,
+-                  buttonLabel: t.general.open,
+-                  onTap: () async {
+-                    await launchUrl(
+-                      Uri.parse('https://localsend.org/privacy'),
+-                      mode: LaunchMode.externalApplication,
+-                    );
+-                  },
+-                ),
+                 if (checkPlatform([TargetPlatform.iOS, TargetPlatform.macOS]))
+                   _ButtonEntry(
+                     label: t.settingsTab.other.termsOfUse,
+@@ -606,7 +589,7 @@ class SettingsTab extends StatelessWidget {
+                   orElse: () => Container(),
+                 ),
+             Text(
+-              '© ${DateTime.now().year} Tien Nam Do',
++              'Based on LocalSend · Apache License 2.0',
+               textAlign: TextAlign.center,
+             ),
+             Center(
+@@ -788,7 +771,9 @@ class _SettingsSection extends StatelessWidget {
+   });
+ 
+   @override
+-  Widget build(BuildContext context) {
++  Widget build(BuildContext context) => FadeSlideIn(child: _body(context));
++
++  Widget _body(BuildContext context) {
+     return Padding(
+       padding: padding,
+       child: Card(
+diff --git a/app/lib/provider/persistence_provider.dart b/app/lib/provider/persistence_provider.dart
+index d9fa086..fa688ff 100644
+--- a/app/lib/provider/persistence_provider.dart
++++ b/app/lib/provider/persistence_provider.dart
+@@ -290,9 +290,9 @@ class PersistenceService {
+   ThemeMode getTheme() {
+     final value = _prefs.getString(_themeKey);
+     if (value == null) {
+-      return ThemeMode.system;
++      return ThemeMode.dark;
+     }
+-    return ThemeMode.values.firstWhereOrNull((theme) => theme.name == value) ?? ThemeMode.system;
++    return ThemeMode.values.firstWhereOrNull((theme) => theme.name == value) ?? ThemeMode.dark;
+   }
+ 
+   Future<void> setTheme(ThemeMode theme) async {
+diff --git a/app/lib/util/ui/glass_page_transitions.dart b/app/lib/util/ui/glass_page_transitions.dart
+new file mode 100644
+index 0000000..2ecf4c9
+--- /dev/null
++++ b/app/lib/util/ui/glass_page_transitions.dart
+@@ -0,0 +1,36 @@
++import 'package:flutter/material.dart';
++
++/// Soft page transition: the new page fades in while rising and scaling up a little,
++/// the page underneath fades out and shrinks slightly. Works with transparent scaffolds.
++class GlassPageTransitionsBuilder extends PageTransitionsBuilder {
++  const GlassPageTransitionsBuilder();
++
++  @override
++  Widget buildTransitions<T>(
++    PageRoute<T> route,
++    BuildContext context,
++    Animation<double> animation,
++    Animation<double> secondaryAnimation,
++    Widget child,
++  ) {
++    final enter = animation.drive(CurveTween(curve: Curves.easeOutCubic));
++    final exit = secondaryAnimation.drive(CurveTween(curve: Curves.easeOutCubic));
++
++    return FadeTransition(
++      opacity: Tween<double>(begin: 1, end: 0).animate(exit),
++      child: ScaleTransition(
++        scale: Tween<double>(begin: 1, end: 0.96).animate(exit),
++        child: FadeTransition(
++          opacity: enter,
++          child: SlideTransition(
++            position: Tween<Offset>(begin: const Offset(0, 0.05), end: Offset.zero).animate(enter),
++            child: ScaleTransition(
++              scale: Tween<double>(begin: 0.97, end: 1).animate(enter),
++              child: child,
++            ),
++          ),
++        ),
++      ),
++    );
++  }
++}
+diff --git a/app/lib/widget/big_button.dart b/app/lib/widget/big_button.dart
+index 6391658..3b99a14 100644
+--- a/app/lib/widget/big_button.dart
++++ b/app/lib/widget/big_button.dart
+@@ -1,5 +1,6 @@
+ import 'package:flutter/material.dart';
+ import 'package:localsend_app/config/theme.dart';
++import 'package:localsend_app/widget/press_scale.dart';
+ import 'package:localsend_app/widget/responsive_builder.dart';
+ 
+ class BigButton extends StatelessWidget {
+@@ -25,7 +26,8 @@ class BigButton extends StatelessWidget {
+     final colorScheme = Theme.of(context).colorScheme;
+     final sizingInformation = SizingInformation(MediaQuery.sizeOf(context).width);
+     final buttonWidth = width ?? (sizingInformation.isDesktop ? desktopWidth : mobileWidth);
+-    return SizedBox(
++    return PressScale(
++      child: SizedBox(
+       width: buttonWidth,
+       height: 65.0,
+       child: ElevatedButton(
+@@ -33,7 +35,7 @@ class BigButton extends StatelessWidget {
+           backgroundColor: filled ? colorScheme.primary : colorScheme.secondaryContainerIfDark,
+           foregroundColor: filled ? colorScheme.onPrimary : colorScheme.onSecondaryContainerIfDark,
+           shape: RoundedRectangleBorder(
+-            borderRadius: BorderRadius.circular(10),
++            borderRadius: BorderRadius.circular(16),
+           ),
+           padding: const EdgeInsets.only(left: 2, right: 2, top: 10, bottom: 8),
+         ),
+@@ -50,6 +52,7 @@ class BigButton extends StatelessWidget {
+           ],
+         ),
+       ),
++      ),
+     );
+   }
+ }
+diff --git a/app/lib/widget/fade_slide_in.dart b/app/lib/widget/fade_slide_in.dart
+new file mode 100644
+index 0000000..f7f0996
+--- /dev/null
++++ b/app/lib/widget/fade_slide_in.dart
+@@ -0,0 +1,87 @@
++import 'dart:async';
++
++import 'package:flutter/material.dart';
++import 'package:localsend_app/provider/settings_provider.dart';
++import 'package:refena_flutter/refena_flutter.dart';
++
++/// Fades its child in while sliding it up a little, once, when it first appears.
++class FadeSlideIn extends StatefulWidget {
++  final Widget child;
++  final Duration delay;
++  final Duration duration;
++  final double offsetY;
++
++  const FadeSlideIn({
++    required this.child,
++    this.delay = Duration.zero,
++    this.duration = const Duration(milliseconds: 450),
++    this.offsetY = 20,
++    super.key,
++  });
++
++  @override
++  State<FadeSlideIn> createState() => _FadeSlideInState();
++}
++
++class _FadeSlideInState extends State<FadeSlideIn> with SingleTickerProviderStateMixin {
++  late final AnimationController _controller;
++  late final CurvedAnimation _curve;
++  Timer? _timer;
++  bool _started = false;
++
++  @override
++  void initState() {
++    super.initState();
++    _controller = AnimationController(vsync: this, duration: widget.duration);
++    _curve = CurvedAnimation(parent: _controller, curve: Curves.easeOutCubic);
++  }
++
++  @override
++  void didChangeDependencies() {
++    super.didChangeDependencies();
++    if (_started) {
++      return;
++    }
++    _started = true;
++
++    final animate = context.read(settingsProvider).enableAnimations && !MediaQuery.disableAnimationsOf(context);
++    if (!animate) {
++      _controller.value = 1;
++    } else if (widget.delay == Duration.zero) {
++      // ignore: discarded_futures
++      _controller.forward();
++    } else {
++      _timer = Timer(widget.delay, () {
++        if (mounted) {
++          // ignore: discarded_futures
++          _controller.forward();
++        }
++      });
++    }
++  }
++
++  @override
++  void dispose() {
++    _timer?.cancel();
++    _curve.dispose();
++    _controller.dispose();
++    super.dispose();
++  }
++
++  @override
++  Widget build(BuildContext context) {
++    return AnimatedBuilder(
++      animation: _curve,
++      child: widget.child,
++      builder: (context, child) {
++        return Opacity(
++          opacity: _curve.value,
++          child: Transform.translate(
++            offset: Offset(0, (1 - _curve.value) * widget.offsetY),
++            child: child,
++          ),
++        );
++      },
++    );
++  }
++}
+diff --git a/app/lib/widget/glass_background.dart b/app/lib/widget/glass_background.dart
+new file mode 100644
+index 0000000..c4973df
+--- /dev/null
++++ b/app/lib/widget/glass_background.dart
+@@ -0,0 +1,96 @@
++import 'dart:math' as math;
++
++import 'package:flutter/material.dart';
++import 'package:localsend_app/provider/settings_provider.dart';
++import 'package:refena_flutter/refena_flutter.dart';
++
++/// Slowly drifting, blurred colour glows behind the whole app.
++/// Pages use transparent scaffolds, so this is what shines through the glass cards.
++class GlassBackground extends StatefulWidget {
++  final Widget child;
++
++  const GlassBackground({required this.child, super.key});
++
++  @override
++  State<GlassBackground> createState() => _GlassBackgroundState();
++}
++
++class _GlassBackgroundState extends State<GlassBackground> with SingleTickerProviderStateMixin {
++  late final AnimationController _controller;
++
++  @override
++  void initState() {
++    super.initState();
++    _controller = AnimationController(vsync: this, duration: const Duration(seconds: 28));
++  }
++
++  @override
++  void didChangeDependencies() {
++    super.didChangeDependencies();
++    final animate = context.read(settingsProvider).enableAnimations && !MediaQuery.disableAnimationsOf(context);
++    if (animate) {
++      if (!_controller.isAnimating) {
++        // ignore: discarded_futures
++        _controller.repeat();
++      }
++    } else {
++      _controller.stop();
++    }
++  }
++
++  @override
++  void dispose() {
++    _controller.dispose();
++    super.dispose();
++  }
++
++  Widget _glow(Alignment center, Color color, double radius, double alpha) {
++    return DecoratedBox(
++      decoration: BoxDecoration(
++        gradient: RadialGradient(
++          center: center,
++          radius: radius,
++          colors: [color.withValues(alpha: alpha), color.withValues(alpha: 0)],
++        ),
++      ),
++    );
++  }
++
++  @override
++  Widget build(BuildContext context) {
++    final scheme = Theme.of(context).colorScheme;
++    final dark = scheme.brightness == Brightness.dark;
++
++    // The OLED colour mode wants real black, so no glows there.
++    if (dark && scheme.surface == Colors.black) {
++      return ColoredBox(color: Colors.black, child: widget.child);
++    }
++
++    final base = dark ? const Color(0xFF070714) : const Color(0xFFF3F2FF);
++    final alpha = dark ? 0.42 : 0.38;
++
++    return Stack(
++      fit: StackFit.expand,
++      children: [
++        ColoredBox(color: base),
++        RepaintBoundary(
++          child: AnimatedBuilder(
++            animation: _controller,
++            builder: (context, _) {
++              final t = _controller.value * 2 * math.pi;
++              return Stack(
++                fit: StackFit.expand,
++                children: [
++                  _glow(Alignment(math.cos(t) * 0.9, -0.6 + math.sin(t) * 0.3), scheme.primary, 1.1, alpha),
++                  _glow(Alignment(math.sin(t + 2.1) * 0.9, 0.7 + math.cos(t + 1.0) * 0.25), scheme.tertiary, 1.0, alpha),
++                  _glow(Alignment(math.cos(-t + 4.2) * 0.8, math.sin(-t + 4.2) * 0.8), scheme.secondary, 0.9, alpha * 0.8),
++                ],
++              );
++            },
++          ),
++        ),
++        widget.child,
++      ],
++    );
++  }
++}
+diff --git a/app/lib/widget/list_tile/custom_list_tile.dart b/app/lib/widget/list_tile/custom_list_tile.dart
+index 50df780..56c926f 100644
+--- a/app/lib/widget/list_tile/custom_list_tile.dart
++++ b/app/lib/widget/list_tile/custom_list_tile.dart
+@@ -1,5 +1,6 @@
+ import 'package:flutter/material.dart';
+ import 'package:localsend_app/config/theme.dart';
++import 'package:localsend_app/widget/fade_slide_in.dart';
+ import 'package:localsend_app/widget/tv_focus_ring.dart';
+ 
+ class CustomListTile extends StatelessWidget {
+@@ -20,8 +21,10 @@ class CustomListTile extends StatelessWidget {
+   });
+ 
+   @override
+-  Widget build(BuildContext context) {
+-    const borderRadius = BorderRadius.all(Radius.circular(10));
++  Widget build(BuildContext context) => FadeSlideIn(child: _card(context));
++
++  Widget _card(BuildContext context) {
++    const borderRadius = BorderRadius.all(Radius.circular(18));
+     const shape = RoundedRectangleBorder(borderRadius: borderRadius);
+     return Card(
+       margin: EdgeInsets.zero,
+diff --git a/app/lib/widget/local_send_logo.dart b/app/lib/widget/local_send_logo.dart
+index 5febff2..d7e745a 100644
+--- a/app/lib/widget/local_send_logo.dart
++++ b/app/lib/widget/local_send_logo.dart
+@@ -24,7 +24,7 @@ class LocalSendLogo extends StatelessWidget {
+         children: [
+           logo,
+           const Text(
+-            'LocalSend',
++            'Link Drop',
+             style: TextStyle(fontSize: 36, fontWeight: FontWeight.bold),
+             textAlign: TextAlign.center,
+           ),
+diff --git a/app/lib/widget/press_scale.dart b/app/lib/widget/press_scale.dart
+new file mode 100644
+index 0000000..a0c34b9
+--- /dev/null
++++ b/app/lib/widget/press_scale.dart
+@@ -0,0 +1,38 @@
++import 'package:flutter/material.dart';
++
++/// Shrinks its child slightly while a finger or pointer is pressed on it.
++/// It only listens to raw pointer events, so taps still reach the child.
++class PressScale extends StatefulWidget {
++  final Widget child;
++  final double scale;
++
++  const PressScale({required this.child, this.scale = 0.94, super.key});
++
++  @override
++  State<PressScale> createState() => _PressScaleState();
++}
++
++class _PressScaleState extends State<PressScale> {
++  bool _down = false;
++
++  void _set(bool down) {
++    if (_down != down) {
++      setState(() => _down = down);
++    }
++  }
++
++  @override
++  Widget build(BuildContext context) {
++    return Listener(
++      onPointerDown: (_) => _set(true),
++      onPointerUp: (_) => _set(false),
++      onPointerCancel: (_) => _set(false),
++      child: AnimatedScale(
++        scale: _down ? widget.scale : 1,
++        duration: const Duration(milliseconds: 120),
++        curve: Curves.easeOut,
++        child: widget.child,
++      ),
++    );
++  }
++}
