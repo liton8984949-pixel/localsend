@@ -32,6 +32,54 @@ jobs:
           mkdir -p $APK_BUILD_DIR
           cp -r . $APK_BUILD_DIR
 
+      - name: Replace Android launcher icons
+        working-directory: ${{ env.APK_BUILD_DIR }}
+        run: |
+          python3 -m pip install --quiet pillow
+          python3 - <<'EOF'
+          from PIL import Image
+          import os
+
+          src = Image.open("app/assets/linkdrop_icon.png").convert("RGBA")
+          sizes = {
+              "mipmap-mdpi": 48,
+              "mipmap-hdpi": 72,
+              "mipmap-xhdpi": 96,
+              "mipmap-xxhdpi": 144,
+              "mipmap-xxxhdpi": 192,
+          }
+          for folder, px in sizes.items():
+              base = f"app/android/app/src/main/res/{folder}"
+              img = src.resize((px, px), Image.Resampling.LANCZOS)
+              for name in (
+                  "ic_launcher.png",
+                  "ic_launcher_round.png",
+                  "ic_launcher_foreground.png",
+                  "ic_launcher_monochrome.png",
+                  "ic_launcher_quicktile_foreground.png",
+              ):
+                  p = f"{base}/{name}"
+                  if os.path.exists(p) or name == "ic_launcher.png":
+                      img.save(p)
+          src.resize((512, 512), Image.Resampling.LANCZOS).save(
+              "app/android/app/src/main/ic_launcher-playstore.png"
+          )
+          EOF
+
+      - name: Clean About LocalSend and Changelog
+        working-directory: ${{ env.APK_BUILD_DIR }}
+        run: |
+          sed -i 's/About LocalSend/About Link Drop/g' app/assets/i18n/en.json app/lib/gen/strings_en.g.dart || true
+          python3 - <<'EOF'
+          from pathlib import Path
+          p = Path("app/lib/pages/about/about_page.dart")
+          if p.exists():
+              txt = p.read_text(encoding="utf-8")
+              txt = txt.replace("Changelog", "")
+              txt = txt.replace("Based on LocalSend · Apache License 2.0", "")
+              p.write_text(txt, encoding="utf-8")
+          EOF
+
       - name: Set up JDK 21
         uses: actions/setup-java@v5
         with:
