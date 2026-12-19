@@ -33,2366 +33,1494 @@ index 4a99120..db44337 100644
              android:process=":quick_tile_service"
              android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
              android:exported="true"
-diff --git a/app/assets/i18n/ar.json b/app/assets/i18n/ar.json
-index f87458b..d06844a 100644
---- a/app/assets/i18n/ar.json
-+++ b/app/assets/i18n/ar.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "اقبل",
-     "accepted": "قُبلت",
-diff --git a/app/assets/i18n/az.json b/app/assets/i18n/az.json
-index 7ee2778..3a1127d 100644
---- a/app/assets/i18n/az.json
-+++ b/app/assets/i18n/az.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Qəbul et",
-     "accepted": "Qəbul edildi",
-diff --git a/app/assets/i18n/be.json b/app/assets/i18n/be.json
-index ad9cea3..0921357 100644
---- a/app/assets/i18n/be.json
-+++ b/app/assets/i18n/be.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Прыняць",
-     "accepted": "Прынята",
-diff --git a/app/assets/i18n/bg.json b/app/assets/i18n/bg.json
-index 0717145..497cfd6 100644
---- a/app/assets/i18n/bg.json
-+++ b/app/assets/i18n/bg.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Приеми",
-     "accepted": "Прието",
-diff --git a/app/assets/i18n/bn.json b/app/assets/i18n/bn.json
-index 2ba563a..5e45736 100644
---- a/app/assets/i18n/bn.json
-+++ b/app/assets/i18n/bn.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "লোকালসেন্ড",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "অ্যাকসেপ্ট করুন",
-     "accepted": "অ্যাকসেপ্টেড",
-diff --git a/app/assets/i18n/ca.json b/app/assets/i18n/ca.json
-index 750de99..7f44029 100644
---- a/app/assets/i18n/ca.json
-+++ b/app/assets/i18n/ca.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Accepta",
-     "accepted": "Acceptat",
-diff --git a/app/assets/i18n/cs.json b/app/assets/i18n/cs.json
-index 803f8b3..0b2b095 100644
---- a/app/assets/i18n/cs.json
-+++ b/app/assets/i18n/cs.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Přijmout",
-     "accepted": "Přijato",
-diff --git a/app/assets/i18n/da.json b/app/assets/i18n/da.json
-index 04b16c7..a7dd698 100644
---- a/app/assets/i18n/da.json
-+++ b/app/assets/i18n/da.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Acceptér",
-     "accepted": "Accepteret",
-diff --git a/app/assets/i18n/de.json b/app/assets/i18n/de.json
-index 6a9a669..cf5b083 100644
---- a/app/assets/i18n/de.json
-+++ b/app/assets/i18n/de.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Akzeptieren",
-     "accepted": "Akzeptiert",
-diff --git a/app/assets/i18n/el.json b/app/assets/i18n/el.json
-index ebd4581..38bb68f 100644
---- a/app/assets/i18n/el.json
-+++ b/app/assets/i18n/el.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Αποδοχή",
-     "accepted": "Αποδεκτό",
-diff --git a/app/assets/i18n/en-IN.json b/app/assets/i18n/en-IN.json
-index 65eeef4..c1e53cb 100644
---- a/app/assets/i18n/en-IN.json
-+++ b/app/assets/i18n/en-IN.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Accept",
-     "accepted": "Accepted",
-diff --git a/app/assets/i18n/en.json b/app/assets/i18n/en.json
-index 06e521b..f055701 100644
---- a/app/assets/i18n/en.json
-+++ b/app/assets/i18n/en.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Accept",
-     "accepted": "Accepted",
-diff --git a/app/assets/i18n/es-ES.json b/app/assets/i18n/es-ES.json
-index 2987eb6..100ebe0 100644
---- a/app/assets/i18n/es-ES.json
-+++ b/app/assets/i18n/es-ES.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Aceptar",
-     "accepted": "Aceptado",
-diff --git a/app/assets/i18n/et.json b/app/assets/i18n/et.json
-index 1d17a21..25bc2c6 100644
---- a/app/assets/i18n/et.json
-+++ b/app/assets/i18n/et.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Nõustu",
-     "accepted": "Nõustusid",
-diff --git a/app/assets/i18n/eu.json b/app/assets/i18n/eu.json
-index e407adb..3759fac 100644
---- a/app/assets/i18n/eu.json
-+++ b/app/assets/i18n/eu.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Onartu",
-     "accepted": "Onartuta",
-diff --git a/app/assets/i18n/fa.json b/app/assets/i18n/fa.json
-index 38e6e73..218d31b 100644
---- a/app/assets/i18n/fa.json
-+++ b/app/assets/i18n/fa.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "لوکال‌سند",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "پذیرفتن",
-     "accepted": "پذیرفته شد",
-diff --git a/app/assets/i18n/fi.json b/app/assets/i18n/fi.json
-index 58e4af4..0627ec7 100644
---- a/app/assets/i18n/fi.json
-+++ b/app/assets/i18n/fi.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Hyväksy",
-     "accepted": "Hyväksytty",
-diff --git a/app/assets/i18n/fil-PH.json b/app/assets/i18n/fil-PH.json
-index 1131051..49163f8 100644
---- a/app/assets/i18n/fil-PH.json
-+++ b/app/assets/i18n/fil-PH.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Tanggapin",
-     "accepted": "Tinanggap",
-diff --git a/app/assets/i18n/fr.json b/app/assets/i18n/fr.json
-index 7301398..71a06fd 100644
---- a/app/assets/i18n/fr.json
-+++ b/app/assets/i18n/fr.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Accepter",
-     "accepted": "Accepté",
-diff --git a/app/assets/i18n/ga.json b/app/assets/i18n/ga.json
-index 7589f9c..86bb120 100644
---- a/app/assets/i18n/ga.json
-+++ b/app/assets/i18n/ga.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Glac",
-     "accepted": "Glactha",
-diff --git a/app/assets/i18n/gl.json b/app/assets/i18n/gl.json
-index dc75ad3..b0e4e29 100644
---- a/app/assets/i18n/gl.json
-+++ b/app/assets/i18n/gl.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Aceptar",
-     "accepted": "Aceptado",
-diff --git a/app/assets/i18n/gu.json b/app/assets/i18n/gu.json
-index d6a3f47..f986056 100644
---- a/app/assets/i18n/gu.json
-+++ b/app/assets/i18n/gu.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "સ્વીકારો",
-     "accepted": "સ્વીકાર્યો",
-diff --git a/app/assets/i18n/he.json b/app/assets/i18n/he.json
-index 486927f..4443159 100644
---- a/app/assets/i18n/he.json
-+++ b/app/assets/i18n/he.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "אישור",
-     "accepted": "התקבל",
-diff --git a/app/assets/i18n/hi.json b/app/assets/i18n/hi.json
-index 649c1ef..06b9acc 100644
---- a/app/assets/i18n/hi.json
-+++ b/app/assets/i18n/hi.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "स्थानीय भेजें (फाइल भेजो)",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "स्वीकार करें",
-     "accepted": "स्वीकृत",
-diff --git a/app/assets/i18n/hu.json b/app/assets/i18n/hu.json
-index 2c70eef..55e7f54 100644
---- a/app/assets/i18n/hu.json
-+++ b/app/assets/i18n/hu.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Elfogad",
-     "accepted": "Elfogadva",
-diff --git a/app/assets/i18n/hy.json b/app/assets/i18n/hy.json
-index d65530c..c1ae217 100644
---- a/app/assets/i18n/hy.json
-+++ b/app/assets/i18n/hy.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Ընդունել",
-     "accepted": "Ընդունված է",
-diff --git a/app/assets/i18n/id.json b/app/assets/i18n/id.json
-index 2512da7..01f3c85 100644
---- a/app/assets/i18n/id.json
-+++ b/app/assets/i18n/id.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Terima",
-     "accepted": "Diterima",
-diff --git a/app/assets/i18n/it.json b/app/assets/i18n/it.json
-index cd132b4..4e50975 100644
---- a/app/assets/i18n/it.json
-+++ b/app/assets/i18n/it.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Accetta",
-     "accepted": "Accettato",
-diff --git a/app/assets/i18n/ja.json b/app/assets/i18n/ja.json
-index 1428af3..8d9efef 100644
---- a/app/assets/i18n/ja.json
-+++ b/app/assets/i18n/ja.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "承諾",
-     "accepted": "承諾済み",
-diff --git a/app/assets/i18n/km.json b/app/assets/i18n/km.json
-index ec53f0c..f132c40 100644
---- a/app/assets/i18n/km.json
-+++ b/app/assets/i18n/km.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "ទទួល",
-     "accepted": "បានទទួល",
-diff --git a/app/assets/i18n/ko.json b/app/assets/i18n/ko.json
-index 0364837..583d8d2 100644
---- a/app/assets/i18n/ko.json
-+++ b/app/assets/i18n/ko.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "수락",
-     "accepted": "수락됨",
-diff --git a/app/assets/i18n/ky.json b/app/assets/i18n/ky.json
-index c9ef402..449ea9f 100644
---- a/app/assets/i18n/ky.json
-+++ b/app/assets/i18n/ky.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Кабыл алуу",
-     "accepted": "Кабыл алынды",
-diff --git a/app/assets/i18n/lo.json b/app/assets/i18n/lo.json
-index ff2c1b5..bac5f0a 100644
---- a/app/assets/i18n/lo.json
-+++ b/app/assets/i18n/lo.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "ຍອມຮັບ",
-     "accepted": "ຍອມຮັບແລ້ວ",
-diff --git a/app/assets/i18n/ml.json b/app/assets/i18n/ml.json
-index 48c23da..1abb670 100644
---- a/app/assets/i18n/ml.json
-+++ b/app/assets/i18n/ml.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "ലോക്കൽസെൻഡ്‌",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "സ്വീകരിക്കുക",
-     "accepted": "അംഗീകരിച്ചു",
-diff --git a/app/assets/i18n/mn.json b/app/assets/i18n/mn.json
-index aa7539c..a059a7b 100644
---- a/app/assets/i18n/mn.json
-+++ b/app/assets/i18n/mn.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Зөвшөөрөх",
-     "accepted": "Зөвшөөрсөн",
-diff --git a/app/assets/i18n/ms.json b/app/assets/i18n/ms.json
-index 4a8efbd..04fe210 100644
---- a/app/assets/i18n/ms.json
-+++ b/app/assets/i18n/ms.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Terima",
-     "accepted": "Diterima",
-diff --git a/app/assets/i18n/ne.json b/app/assets/i18n/ne.json
-index 17d44e5..5628373 100644
---- a/app/assets/i18n/ne.json
-+++ b/app/assets/i18n/ne.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "स्वीकार गर्नुहोस्",
-     "accepted": "स्वीकृत",
-diff --git a/app/assets/i18n/nl.json b/app/assets/i18n/nl.json
-index c0f0e13..3562244 100644
---- a/app/assets/i18n/nl.json
-+++ b/app/assets/i18n/nl.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Accepteren",
-     "accepted": "Geaccepteerd",
-diff --git a/app/assets/i18n/pl.json b/app/assets/i18n/pl.json
-index 73e6af9..9109861 100644
---- a/app/assets/i18n/pl.json
-+++ b/app/assets/i18n/pl.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Akceptuj",
-     "accepted": "Zaakceptowane",
-diff --git a/app/assets/i18n/pt-BR.json b/app/assets/i18n/pt-BR.json
-index 929e697..b24b5c7 100644
---- a/app/assets/i18n/pt-BR.json
-+++ b/app/assets/i18n/pt-BR.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Aceitar",
-     "accepted": "Aceito",
-diff --git a/app/assets/i18n/pt-PT.json b/app/assets/i18n/pt-PT.json
-index 1b2f17d..d838a08 100644
---- a/app/assets/i18n/pt-PT.json
-+++ b/app/assets/i18n/pt-PT.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Aceitar",
-     "accepted": "Aceito",
-diff --git a/app/assets/i18n/ro.json b/app/assets/i18n/ro.json
-index 505de92..6502b52 100644
---- a/app/assets/i18n/ro.json
-+++ b/app/assets/i18n/ro.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Acceptă",
-     "accepted": "Acceptat",
-diff --git a/app/assets/i18n/ru.json b/app/assets/i18n/ru.json
-index e426e6c..518fcb8 100644
---- a/app/assets/i18n/ru.json
-+++ b/app/assets/i18n/ru.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Принять",
-     "accepted": "Принято",
-diff --git a/app/assets/i18n/si.json b/app/assets/i18n/si.json
-index 01b1a61..593d521 100644
---- a/app/assets/i18n/si.json
-+++ b/app/assets/i18n/si.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "පිළිගන්න",
-     "accepted": "පිළිගත්",
-diff --git a/app/assets/i18n/sk.json b/app/assets/i18n/sk.json
-index b7f3b69..639f0e4 100644
---- a/app/assets/i18n/sk.json
-+++ b/app/assets/i18n/sk.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Prijať",
-     "accepted": "Prijaté",
-diff --git a/app/assets/i18n/sl.json b/app/assets/i18n/sl.json
-index fb79894..2a9d3fa 100644
---- a/app/assets/i18n/sl.json
-+++ b/app/assets/i18n/sl.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Sprejmi",
-     "accepted": "Sprejeto",
-diff --git a/app/assets/i18n/sr-Cyrl.json b/app/assets/i18n/sr-Cyrl.json
-index dda8d11..d17a55c 100644
---- a/app/assets/i18n/sr-Cyrl.json
-+++ b/app/assets/i18n/sr-Cyrl.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Прихвати",
-     "accepted": "Прихваћено",
-diff --git a/app/assets/i18n/sr.json b/app/assets/i18n/sr.json
-index e4d9ffa..6e17244 100644
---- a/app/assets/i18n/sr.json
-+++ b/app/assets/i18n/sr.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Prihvati",
-     "accepted": "Prihvaćeno",
-diff --git a/app/assets/i18n/sv.json b/app/assets/i18n/sv.json
-index c9f12c9..57b82cd 100644
---- a/app/assets/i18n/sv.json
-+++ b/app/assets/i18n/sv.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Acceptera",
-     "accepted": "Accepterad",
-diff --git a/app/assets/i18n/ta.json b/app/assets/i18n/ta.json
-index 1934745..c4ec50c 100644
---- a/app/assets/i18n/ta.json
-+++ b/app/assets/i18n/ta.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "உள்ளக",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "ஏற்றுக்கொள்",
-     "accepted": "ஏற்றுக்கொள்ளப்பட்டது",
-diff --git a/app/assets/i18n/th.json b/app/assets/i18n/th.json
-index c5d8002..a3e005d 100644
---- a/app/assets/i18n/th.json
-+++ b/app/assets/i18n/th.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "ยอมรับ",
-     "accepted": "ยอมรับแล้ว",
-diff --git a/app/assets/i18n/tr.json b/app/assets/i18n/tr.json
-index bc133a4..b0c8996 100644
---- a/app/assets/i18n/tr.json
-+++ b/app/assets/i18n/tr.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Kabul Et",
-     "accepted": "Kabul Edildi",
-diff --git a/app/assets/i18n/uk.json b/app/assets/i18n/uk.json
-index 7807cf0..76c9155 100644
---- a/app/assets/i18n/uk.json
-+++ b/app/assets/i18n/uk.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Прийняти",
-     "accepted": "Прийнято",
-diff --git a/app/assets/i18n/ur.json b/app/assets/i18n/ur.json
-index c663f0b..c988070 100644
---- a/app/assets/i18n/ur.json
-+++ b/app/assets/i18n/ur.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "قبول کریں",
-     "accepted": "قبول کر لیا",
-diff --git a/app/assets/i18n/uz.json b/app/assets/i18n/uz.json
-index 9f68dda..b846449 100644
---- a/app/assets/i18n/uz.json
-+++ b/app/assets/i18n/uz.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Qabul qilish",
-     "accepted": "Qabul qilindi",
-diff --git a/app/assets/i18n/vi.json b/app/assets/i18n/vi.json
-index ddb33a7..bedf9f4 100644
---- a/app/assets/i18n/vi.json
-+++ b/app/assets/i18n/vi.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "Đồng ý",
-     "accepted": "Đã đồng ý",
-diff --git a/app/assets/i18n/zh-CN.json b/app/assets/i18n/zh-CN.json
-index fd2c167..2fb6313 100644
---- a/app/assets/i18n/zh-CN.json
-+++ b/app/assets/i18n/zh-CN.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "接受",
-     "accepted": "已接受",
-diff --git a/app/assets/i18n/zh-HK.json b/app/assets/i18n/zh-HK.json
-index 71bdd5e..6d0423a 100644
---- a/app/assets/i18n/zh-HK.json
-+++ b/app/assets/i18n/zh-HK.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "接受",
-     "accepted": "已接受",
-diff --git a/app/assets/i18n/zh-TW.json b/app/assets/i18n/zh-TW.json
-index b793b84..228ab8b 100644
---- a/app/assets/i18n/zh-TW.json
-+++ b/app/assets/i18n/zh-TW.json
-@@ -1,5 +1,5 @@
- {
--  "appName": "LocalSend",
-+  "appName": "Link Drop",
-   "general": {
-     "accept": "接受",
-     "accepted": "已接受",
-diff --git a/app/lib/config/theme.dart b/app/lib/config/theme.dart
-index 2185e0b..be6cdf1 100644
---- a/app/lib/config/theme.dart
-+++ b/app/lib/config/theme.dart
-@@ -4,11 +4,12 @@ import 'package:localsend_app/gen/strings.g.dart';
- import 'package:localsend_app/model/persistence/color_mode.dart';
- import 'package:localsend_app/provider/device_info_provider.dart';
- import 'package:localsend_app/util/native/platform_check.dart';
-+import 'package:localsend_app/util/ui/glass_page_transitions.dart';
- import 'package:localsend_app/util/ui/dynamic_colors.dart';
- import 'package:refena_flutter/refena_flutter.dart';
- import 'package:yaru/yaru.dart' as yaru;
- 
--final _borderRadius = BorderRadius.circular(5);
-+final _borderRadius = BorderRadius.circular(14);
- 
- ThemeData getTheme(ColorMode colorMode, Color customColor, Brightness brightness, DynamicColors? dynamicColors, {required bool isTv}) {
-   final theme = colorMode == ColorMode.yaru ? _getYaruTheme(brightness) : _getLocalSendTheme(colorMode, customColor, brightness, dynamicColors);
-@@ -17,14 +18,12 @@ ThemeData getTheme(ColorMode colorMode, Color customColor, Brightness brightness
- 
- ThemeData _getLocalSendTheme(ColorMode colorMode, Color customColor, Brightness brightness, DynamicColors? dynamicColors) {
-   final colorScheme = _determineColorScheme(colorMode, customColor, brightness, dynamicColors);
-+  final dark = colorScheme.brightness == Brightness.dark;
-+  final glass = glassFill(colorScheme);
-+  final glassLine = glassBorder(colorScheme);
- 
--  final lightInputBorder = OutlineInputBorder(
--    borderSide: BorderSide(color: colorScheme.secondaryContainer),
--    borderRadius: _borderRadius,
--  );
--
--  final darkInputBorder = OutlineInputBorder(
--    borderSide: BorderSide(color: colorScheme.secondaryContainer),
-+  final inputBorder = OutlineInputBorder(
-+    borderSide: BorderSide(color: glassLine),
-     borderRadius: _borderRadius,
-   );
- 
-@@ -55,27 +54,77 @@ ThemeData _getLocalSendTheme(ColorMode colorMode, Color customColor, Brightness
-     useMaterial3: true,
-     // same density on all platforms so desktop matches mobile (defaults to compact on desktop)
-     visualDensity: VisualDensity.standard,
--    navigationBarTheme: colorScheme.brightness == Brightness.dark
--        ? NavigationBarThemeData(
--            iconTheme: WidgetStateProperty.all(const IconThemeData(color: Colors.white)),
--          )
--        : null,
-+    // The animated glow behind the app (see GlassBackground) shows through every page.
-+    scaffoldBackgroundColor: Colors.transparent,
-+    pageTransitionsTheme: const PageTransitionsTheme(
-+      builders: {
-+        TargetPlatform.android: GlassPageTransitionsBuilder(),
-+        TargetPlatform.iOS: GlassPageTransitionsBuilder(),
-+        TargetPlatform.linux: GlassPageTransitionsBuilder(),
-+        TargetPlatform.macOS: GlassPageTransitionsBuilder(),
-+        TargetPlatform.windows: GlassPageTransitionsBuilder(),
-+        TargetPlatform.fuchsia: GlassPageTransitionsBuilder(),
-+      },
-+    ),
-+    appBarTheme: const AppBarTheme(
-+      backgroundColor: Colors.transparent,
-+      surfaceTintColor: Colors.transparent,
-+      elevation: 0,
-+      scrolledUnderElevation: 0,
-+    ),
-+    cardTheme: CardThemeData(
-+      color: glass,
-+      elevation: 0,
-+      shadowColor: Colors.transparent,
-+      surfaceTintColor: Colors.transparent,
-+      shape: RoundedRectangleBorder(
-+        borderRadius: BorderRadius.circular(22),
-+        side: BorderSide(color: glassLine),
-+      ),
-+    ),
-+    dialogTheme: DialogThemeData(
-+      backgroundColor: dark ? const Color(0xF2161630) : const Color(0xF5FFFFFF),
-+      surfaceTintColor: Colors.transparent,
-+      shape: RoundedRectangleBorder(
-+        borderRadius: BorderRadius.circular(26),
-+        side: BorderSide(color: glassLine),
-+      ),
-+    ),
-+    bottomSheetTheme: BottomSheetThemeData(
-+      backgroundColor: dark ? const Color(0xF2161630) : const Color(0xF5FFFFFF),
-+      modalBackgroundColor: dark ? const Color(0xF2161630) : const Color(0xF5FFFFFF),
-+      surfaceTintColor: Colors.transparent,
-+      shape: const RoundedRectangleBorder(
-+        borderRadius: BorderRadius.vertical(top: Radius.circular(28)),
-+      ),
-+    ),
-+    navigationBarTheme: NavigationBarThemeData(
-+      backgroundColor: dark ? Colors.white.withValues(alpha: 0.06) : Colors.white.withValues(alpha: 0.5),
-+      surfaceTintColor: Colors.transparent,
-+      elevation: 0,
-+      indicatorColor: colorScheme.primary.withValues(alpha: dark ? 0.35 : 0.22),
-+      indicatorShape: const StadiumBorder(),
-+      iconTheme: dark ? WidgetStateProperty.all(const IconThemeData(color: Colors.white)) : null,
-+    ),
-     inputDecorationTheme: InputDecorationTheme(
-       filled: true,
--      fillColor: colorScheme.secondaryContainer,
--      border: colorScheme.brightness == Brightness.light ? lightInputBorder : darkInputBorder,
--      focusedBorder: colorScheme.brightness == Brightness.light ? lightInputBorder : darkInputBorder,
--      enabledBorder: colorScheme.brightness == Brightness.light ? lightInputBorder : darkInputBorder,
--      contentPadding: const EdgeInsets.symmetric(vertical: 0, horizontal: 10),
-+      fillColor: glass,
-+      border: inputBorder,
-+      focusedBorder: inputBorder.copyWith(borderSide: BorderSide(color: colorScheme.primary, width: 1.5)),
-+      enabledBorder: inputBorder,
-+      contentPadding: const EdgeInsets.symmetric(vertical: 0, horizontal: 14),
-     ),
-     elevatedButtonTheme: ElevatedButtonThemeData(
-       style: ElevatedButton.styleFrom(
--        foregroundColor: colorScheme.brightness == Brightness.dark ? Colors.white : null,
-+        foregroundColor: dark ? Colors.white : null,
-+        elevation: 0,
-+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
-         padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-       ),
-     ),
-     textButtonTheme: TextButtonThemeData(
-       style: TextButton.styleFrom(
-+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
-         padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-       ),
-     ),
-@@ -83,6 +132,16 @@ ThemeData _getLocalSendTheme(ColorMode colorMode, Color customColor, Brightness
-   );
- }
- 
-+/// Translucent fill of glass surfaces such as cards.
-+Color glassFill(ColorScheme scheme) {
-+  return scheme.brightness == Brightness.dark ? Colors.white.withValues(alpha: 0.08) : Colors.white.withValues(alpha: 0.55);
-+}
-+
-+/// Thin light edge of glass surfaces.
-+Color glassBorder(ColorScheme scheme) {
-+  return scheme.brightness == Brightness.dark ? Colors.white.withValues(alpha: 0.14) : Colors.white.withValues(alpha: 0.85);
-+}
-+
- Future<void> updateSystemOverlayStyle(BuildContext context) async {
-   final brightness = Theme.of(context).brightness;
-   await updateSystemOverlayStyleWithBrightness(brightness);
-@@ -119,7 +178,7 @@ Future<void> updateSystemOverlayStyleWithBrightness(Brightness brightness) async
- extension ThemeDataExt on ThemeData {
-   /// This is the actual [cardColor] being used.
-   Color get cardColorWithElevation {
--    return ElevationOverlay.applySurfaceTint(cardColor, colorScheme.surfaceTint, 1);
-+    return colorScheme.brightness == Brightness.dark ? Colors.white.withValues(alpha: 0.06) : Colors.white.withValues(alpha: 0.5);
-   }
- }
- 
-@@ -129,7 +188,7 @@ extension ColorSchemeExt on ColorScheme {
-   }
- 
-   Color? get secondaryContainerIfDark {
--    return brightness == Brightness.dark ? secondaryContainer : null;
-+    return brightness == Brightness.dark ? Colors.white.withValues(alpha: 0.09) : null;
-   }
- 
-   Color? get onSecondaryContainerIfDark {
-@@ -168,7 +227,7 @@ ThemeData _withFocusRing(ThemeData theme) {
- 
- ColorScheme _determineColorScheme(ColorMode mode, Color customColor, Brightness brightness, DynamicColors? dynamicColors) {
-   final defaultColorScheme = ColorScheme.fromSeed(
--    seedColor: Colors.teal,
-+    seedColor: const Color(0xFF7C4DFF),
-     brightness: brightness,
-   );
- 
-diff --git a/app/lib/gen/strings_ar.g.dart b/app/lib/gen/strings_ar.g.dart
-index 73c9e10..70ac5a9 100644
---- a/app/lib/gen/strings_ar.g.dart
-+++ b/app/lib/gen/strings_ar.g.dart
-@@ -40,7 +40,7 @@ class TranslationsAr extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$ar general = _Translations$general$ar._(_root);
-   @override
-diff --git a/app/lib/gen/strings_az.g.dart b/app/lib/gen/strings_az.g.dart
-index a5de587..d52c1ff 100644
---- a/app/lib/gen/strings_az.g.dart
-+++ b/app/lib/gen/strings_az.g.dart
-@@ -40,7 +40,7 @@ class TranslationsAz extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$az general = _Translations$general$az._(_root);
-   @override
-diff --git a/app/lib/gen/strings_be.g.dart b/app/lib/gen/strings_be.g.dart
-index 7a98b20..ead4964 100644
---- a/app/lib/gen/strings_be.g.dart
-+++ b/app/lib/gen/strings_be.g.dart
-@@ -40,7 +40,7 @@ class TranslationsBe extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$be general = _Translations$general$be._(_root);
-   @override
-diff --git a/app/lib/gen/strings_bg.g.dart b/app/lib/gen/strings_bg.g.dart
-index 3f3791a..c43e8b3 100644
---- a/app/lib/gen/strings_bg.g.dart
-+++ b/app/lib/gen/strings_bg.g.dart
-@@ -40,7 +40,7 @@ class TranslationsBg extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$bg general = _Translations$general$bg._(_root);
-   @override
-diff --git a/app/lib/gen/strings_bn.g.dart b/app/lib/gen/strings_bn.g.dart
-index c26ef44..8e6ebcd 100644
---- a/app/lib/gen/strings_bn.g.dart
-+++ b/app/lib/gen/strings_bn.g.dart
-@@ -40,7 +40,7 @@ class TranslationsBn extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'লোকালসেন্ড';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$bn general = _Translations$general$bn._(_root);
-   @override
-diff --git a/app/lib/gen/strings_ca.g.dart b/app/lib/gen/strings_ca.g.dart
-index dcf3ccc..026512d 100644
---- a/app/lib/gen/strings_ca.g.dart
-+++ b/app/lib/gen/strings_ca.g.dart
-@@ -40,7 +40,7 @@ class TranslationsCa extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$ca general = _Translations$general$ca._(_root);
-   @override
-diff --git a/app/lib/gen/strings_cs.g.dart b/app/lib/gen/strings_cs.g.dart
-index 8bf52ab..39f9e54 100644
---- a/app/lib/gen/strings_cs.g.dart
-+++ b/app/lib/gen/strings_cs.g.dart
-@@ -40,7 +40,7 @@ class TranslationsCs extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$cs general = _Translations$general$cs._(_root);
-   @override
-diff --git a/app/lib/gen/strings_da.g.dart b/app/lib/gen/strings_da.g.dart
-index 0d7f027..180528d 100644
---- a/app/lib/gen/strings_da.g.dart
-+++ b/app/lib/gen/strings_da.g.dart
-@@ -40,7 +40,7 @@ class TranslationsDa extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$da general = _Translations$general$da._(_root);
-   @override
-diff --git a/app/lib/gen/strings_de.g.dart b/app/lib/gen/strings_de.g.dart
-index d07dec7..9c60c1b 100644
---- a/app/lib/gen/strings_de.g.dart
-+++ b/app/lib/gen/strings_de.g.dart
-@@ -40,7 +40,7 @@ class TranslationsDe extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$de general = _Translations$general$de._(_root);
-   @override
-diff --git a/app/lib/gen/strings_el.g.dart b/app/lib/gen/strings_el.g.dart
-index 7731609..a36ce25 100644
---- a/app/lib/gen/strings_el.g.dart
-+++ b/app/lib/gen/strings_el.g.dart
-@@ -40,7 +40,7 @@ class TranslationsEl extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$el general = _Translations$general$el._(_root);
-   @override
-diff --git a/app/lib/gen/strings_en.g.dart b/app/lib/gen/strings_en.g.dart
-index efecd41..1dd6d96 100644
---- a/app/lib/gen/strings_en.g.dart
-+++ b/app/lib/gen/strings_en.g.dart
-@@ -44,7 +44,7 @@ class Translations with BaseTranslations<AppLocale, Translations> {
-   // Translations
- 
-   /// en: 'LocalSend'
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
- 
-   late final Translations$general$en general = Translations$general$en.internal(_root);
-   late final Translations$receiveTab$en receiveTab = Translations$receiveTab$en.internal(_root);
-diff --git a/app/lib/gen/strings_en_IN.g.dart b/app/lib/gen/strings_en_IN.g.dart
-index bda0d05..5502294 100644
---- a/app/lib/gen/strings_en_IN.g.dart
-+++ b/app/lib/gen/strings_en_IN.g.dart
-@@ -40,7 +40,7 @@ class TranslationsEnIn extends Translations with BaseTranslations<AppLocale, Tra
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$en_IN general = _Translations$general$en_IN._(_root);
-   @override
-diff --git a/app/lib/gen/strings_es_ES.g.dart b/app/lib/gen/strings_es_ES.g.dart
-index 3ad32ed..71ae6d0 100644
---- a/app/lib/gen/strings_es_ES.g.dart
-+++ b/app/lib/gen/strings_es_ES.g.dart
-@@ -40,7 +40,7 @@ class TranslationsEsEs extends Translations with BaseTranslations<AppLocale, Tra
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$es_ES general = _Translations$general$es_ES._(_root);
-   @override
-diff --git a/app/lib/gen/strings_et.g.dart b/app/lib/gen/strings_et.g.dart
-index d638358..3c4b869 100644
---- a/app/lib/gen/strings_et.g.dart
-+++ b/app/lib/gen/strings_et.g.dart
-@@ -40,7 +40,7 @@ class TranslationsEt extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$et general = _Translations$general$et._(_root);
-   @override
-diff --git a/app/lib/gen/strings_eu.g.dart b/app/lib/gen/strings_eu.g.dart
-index e36188c..c1f71d8 100644
---- a/app/lib/gen/strings_eu.g.dart
-+++ b/app/lib/gen/strings_eu.g.dart
-@@ -40,7 +40,7 @@ class TranslationsEu extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$eu general = _Translations$general$eu._(_root);
-   @override
-diff --git a/app/lib/gen/strings_fa.g.dart b/app/lib/gen/strings_fa.g.dart
-index 6834131..79014dc 100644
---- a/app/lib/gen/strings_fa.g.dart
-+++ b/app/lib/gen/strings_fa.g.dart
-@@ -40,7 +40,7 @@ class TranslationsFa extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'لوکال‌سند';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$fa general = _Translations$general$fa._(_root);
-   @override
-diff --git a/app/lib/gen/strings_fi.g.dart b/app/lib/gen/strings_fi.g.dart
-index 9221606..29fe9f7 100644
---- a/app/lib/gen/strings_fi.g.dart
-+++ b/app/lib/gen/strings_fi.g.dart
-@@ -40,7 +40,7 @@ class TranslationsFi extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$fi general = _Translations$general$fi._(_root);
-   @override
-diff --git a/app/lib/gen/strings_fil_PH.g.dart b/app/lib/gen/strings_fil_PH.g.dart
-index 5f0dbb7..e14a3a7 100644
---- a/app/lib/gen/strings_fil_PH.g.dart
-+++ b/app/lib/gen/strings_fil_PH.g.dart
-@@ -40,7 +40,7 @@ class TranslationsFilPh extends Translations with BaseTranslations<AppLocale, Tr
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$fil_PH general = _Translations$general$fil_PH._(_root);
-   @override
-diff --git a/app/lib/gen/strings_fr.g.dart b/app/lib/gen/strings_fr.g.dart
-index dbf341b..541cf46 100644
---- a/app/lib/gen/strings_fr.g.dart
-+++ b/app/lib/gen/strings_fr.g.dart
-@@ -40,7 +40,7 @@ class TranslationsFr extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$fr general = _Translations$general$fr._(_root);
-   @override
-diff --git a/app/lib/gen/strings_ga.g.dart b/app/lib/gen/strings_ga.g.dart
-index becb5fd..34fcee5 100644
---- a/app/lib/gen/strings_ga.g.dart
-+++ b/app/lib/gen/strings_ga.g.dart
-@@ -40,7 +40,7 @@ class TranslationsGa extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$ga general = _Translations$general$ga._(_root);
-   @override
-diff --git a/app/lib/gen/strings_gl.g.dart b/app/lib/gen/strings_gl.g.dart
-index c5c17b0..8c425a4 100644
---- a/app/lib/gen/strings_gl.g.dart
-+++ b/app/lib/gen/strings_gl.g.dart
-@@ -40,7 +40,7 @@ class TranslationsGl extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$gl general = _Translations$general$gl._(_root);
-   @override
-diff --git a/app/lib/gen/strings_gu.g.dart b/app/lib/gen/strings_gu.g.dart
-index 796d999..14efea0 100644
---- a/app/lib/gen/strings_gu.g.dart
-+++ b/app/lib/gen/strings_gu.g.dart
-@@ -40,7 +40,7 @@ class TranslationsGu extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$gu general = _Translations$general$gu._(_root);
-   @override
-diff --git a/app/lib/gen/strings_he.g.dart b/app/lib/gen/strings_he.g.dart
-index c6631a1..ab193d3 100644
---- a/app/lib/gen/strings_he.g.dart
-+++ b/app/lib/gen/strings_he.g.dart
-@@ -40,7 +40,7 @@ class TranslationsHe extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$he general = _Translations$general$he._(_root);
-   @override
-diff --git a/app/lib/gen/strings_hi.g.dart b/app/lib/gen/strings_hi.g.dart
-index 95f4e53..f46229b 100644
---- a/app/lib/gen/strings_hi.g.dart
-+++ b/app/lib/gen/strings_hi.g.dart
-@@ -40,7 +40,7 @@ class TranslationsHi extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'स्थानीय भेजें (फाइल भेजो)';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$hi general = _Translations$general$hi._(_root);
-   @override
-diff --git a/app/lib/gen/strings_hu.g.dart b/app/lib/gen/strings_hu.g.dart
-index da22c3a..7dcaff8 100644
---- a/app/lib/gen/strings_hu.g.dart
-+++ b/app/lib/gen/strings_hu.g.dart
-@@ -40,7 +40,7 @@ class TranslationsHu extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$hu general = _Translations$general$hu._(_root);
-   @override
-diff --git a/app/lib/gen/strings_hy.g.dart b/app/lib/gen/strings_hy.g.dart
-index 25d938d..fc0286b 100644
---- a/app/lib/gen/strings_hy.g.dart
-+++ b/app/lib/gen/strings_hy.g.dart
-@@ -40,7 +40,7 @@ class TranslationsHy extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$hy general = _Translations$general$hy._(_root);
-   @override
-diff --git a/app/lib/gen/strings_id.g.dart b/app/lib/gen/strings_id.g.dart
-index addb2a7..6a18f55 100644
---- a/app/lib/gen/strings_id.g.dart
-+++ b/app/lib/gen/strings_id.g.dart
-@@ -40,7 +40,7 @@ class TranslationsId extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$id general = _Translations$general$id._(_root);
-   @override
-diff --git a/app/lib/gen/strings_it.g.dart b/app/lib/gen/strings_it.g.dart
-index 5f2e6ca..c249ebd 100644
---- a/app/lib/gen/strings_it.g.dart
-+++ b/app/lib/gen/strings_it.g.dart
-@@ -40,7 +40,7 @@ class TranslationsIt extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$it general = _Translations$general$it._(_root);
-   @override
-diff --git a/app/lib/gen/strings_ja.g.dart b/app/lib/gen/strings_ja.g.dart
-index ca00b05..dad1fa6 100644
---- a/app/lib/gen/strings_ja.g.dart
-+++ b/app/lib/gen/strings_ja.g.dart
-@@ -40,7 +40,7 @@ class TranslationsJa extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$ja general = _Translations$general$ja._(_root);
-   @override
-diff --git a/app/lib/gen/strings_km.g.dart b/app/lib/gen/strings_km.g.dart
-index 82452bb..ac8f975 100644
---- a/app/lib/gen/strings_km.g.dart
-+++ b/app/lib/gen/strings_km.g.dart
-@@ -40,7 +40,7 @@ class TranslationsKm extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$km general = _Translations$general$km._(_root);
-   @override
-diff --git a/app/lib/gen/strings_ko.g.dart b/app/lib/gen/strings_ko.g.dart
-index 1f832c2..185ade8 100644
---- a/app/lib/gen/strings_ko.g.dart
-+++ b/app/lib/gen/strings_ko.g.dart
-@@ -40,7 +40,7 @@ class TranslationsKo extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$ko general = _Translations$general$ko._(_root);
-   @override
-diff --git a/app/lib/gen/strings_ky.g.dart b/app/lib/gen/strings_ky.g.dart
-index 872646c..6cf2e3d 100644
---- a/app/lib/gen/strings_ky.g.dart
-+++ b/app/lib/gen/strings_ky.g.dart
-@@ -40,7 +40,7 @@ class TranslationsKy extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$ky general = _Translations$general$ky._(_root);
-   @override
-diff --git a/app/lib/gen/strings_lo.g.dart b/app/lib/gen/strings_lo.g.dart
-index 4690337..0bc9ef3 100644
---- a/app/lib/gen/strings_lo.g.dart
-+++ b/app/lib/gen/strings_lo.g.dart
-@@ -40,7 +40,7 @@ class TranslationsLo extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$lo general = _Translations$general$lo._(_root);
-   @override
-diff --git a/app/lib/gen/strings_ml.g.dart b/app/lib/gen/strings_ml.g.dart
-index 21c4be6..c6c36b1 100644
---- a/app/lib/gen/strings_ml.g.dart
-+++ b/app/lib/gen/strings_ml.g.dart
-@@ -40,7 +40,7 @@ class TranslationsMl extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'ലോക്കൽസെൻഡ്‌';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$ml general = _Translations$general$ml._(_root);
-   @override
-diff --git a/app/lib/gen/strings_mn.g.dart b/app/lib/gen/strings_mn.g.dart
-index 6f99f3a..5af758f 100644
---- a/app/lib/gen/strings_mn.g.dart
-+++ b/app/lib/gen/strings_mn.g.dart
-@@ -40,7 +40,7 @@ class TranslationsMn extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$mn general = _Translations$general$mn._(_root);
-   @override
-diff --git a/app/lib/gen/strings_ms.g.dart b/app/lib/gen/strings_ms.g.dart
-index ddbfa89..cccc3de 100644
---- a/app/lib/gen/strings_ms.g.dart
-+++ b/app/lib/gen/strings_ms.g.dart
-@@ -40,7 +40,7 @@ class TranslationsMs extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$ms general = _Translations$general$ms._(_root);
-   @override
-diff --git a/app/lib/gen/strings_ne.g.dart b/app/lib/gen/strings_ne.g.dart
-index fa6c2c2..2addd77 100644
---- a/app/lib/gen/strings_ne.g.dart
-+++ b/app/lib/gen/strings_ne.g.dart
-@@ -40,7 +40,7 @@ class TranslationsNe extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$ne general = _Translations$general$ne._(_root);
-   @override
-diff --git a/app/lib/gen/strings_nl.g.dart b/app/lib/gen/strings_nl.g.dart
-index 288bb23..399afd6 100644
---- a/app/lib/gen/strings_nl.g.dart
-+++ b/app/lib/gen/strings_nl.g.dart
-@@ -40,7 +40,7 @@ class TranslationsNl extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$nl general = _Translations$general$nl._(_root);
-   @override
-diff --git a/app/lib/gen/strings_pl.g.dart b/app/lib/gen/strings_pl.g.dart
-index ca976ba..afc1e9d 100644
---- a/app/lib/gen/strings_pl.g.dart
-+++ b/app/lib/gen/strings_pl.g.dart
-@@ -40,7 +40,7 @@ class TranslationsPl extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$pl general = _Translations$general$pl._(_root);
-   @override
-diff --git a/app/lib/gen/strings_pt_BR.g.dart b/app/lib/gen/strings_pt_BR.g.dart
-index fd3d71b..c57c212 100644
---- a/app/lib/gen/strings_pt_BR.g.dart
-+++ b/app/lib/gen/strings_pt_BR.g.dart
-@@ -40,7 +40,7 @@ class TranslationsPtBr extends Translations with BaseTranslations<AppLocale, Tra
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final Translations$general$pt_BR general = Translations$general$pt_BR.internal(_root);
-   @override
-diff --git a/app/lib/gen/strings_pt_PT.g.dart b/app/lib/gen/strings_pt_PT.g.dart
-index 769e9f1..8a434dc 100644
---- a/app/lib/gen/strings_pt_PT.g.dart
-+++ b/app/lib/gen/strings_pt_PT.g.dart
-@@ -40,7 +40,7 @@ class TranslationsPtPt extends Translations with BaseTranslations<AppLocale, Tra
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final Translations$general$pt_PT general = Translations$general$pt_PT.internal(_root);
-   @override
-diff --git a/app/lib/gen/strings_ro.g.dart b/app/lib/gen/strings_ro.g.dart
-index 6835c1f..9e863fa 100644
---- a/app/lib/gen/strings_ro.g.dart
-+++ b/app/lib/gen/strings_ro.g.dart
-@@ -40,7 +40,7 @@ class TranslationsRo extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$ro general = _Translations$general$ro._(_root);
-   @override
-diff --git a/app/lib/gen/strings_ru.g.dart b/app/lib/gen/strings_ru.g.dart
-index b324142..e0bec07 100644
---- a/app/lib/gen/strings_ru.g.dart
-+++ b/app/lib/gen/strings_ru.g.dart
-@@ -40,7 +40,7 @@ class TranslationsRu extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$ru general = _Translations$general$ru._(_root);
-   @override
-diff --git a/app/lib/gen/strings_si.g.dart b/app/lib/gen/strings_si.g.dart
-index 26297ae..5e5b657 100644
---- a/app/lib/gen/strings_si.g.dart
-+++ b/app/lib/gen/strings_si.g.dart
-@@ -40,7 +40,7 @@ class TranslationsSi extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$si general = _Translations$general$si._(_root);
-   @override
-diff --git a/app/lib/gen/strings_sk.g.dart b/app/lib/gen/strings_sk.g.dart
-index 19e1be4..0297353 100644
---- a/app/lib/gen/strings_sk.g.dart
-+++ b/app/lib/gen/strings_sk.g.dart
-@@ -40,7 +40,7 @@ class TranslationsSk extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$sk general = _Translations$general$sk._(_root);
-   @override
-diff --git a/app/lib/gen/strings_sl.g.dart b/app/lib/gen/strings_sl.g.dart
-index 8f24809..ca21896 100644
---- a/app/lib/gen/strings_sl.g.dart
-+++ b/app/lib/gen/strings_sl.g.dart
-@@ -40,7 +40,7 @@ class TranslationsSl extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$sl general = _Translations$general$sl._(_root);
-   @override
-diff --git a/app/lib/gen/strings_sr.g.dart b/app/lib/gen/strings_sr.g.dart
-index 5536ee1..8d2e869 100644
---- a/app/lib/gen/strings_sr.g.dart
-+++ b/app/lib/gen/strings_sr.g.dart
-@@ -40,7 +40,7 @@ class TranslationsSr extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final Translations$general$sr general = Translations$general$sr.internal(_root);
-   @override
-diff --git a/app/lib/gen/strings_sr_Cyrl.g.dart b/app/lib/gen/strings_sr_Cyrl.g.dart
-index 916dd89..7f8ff93 100644
---- a/app/lib/gen/strings_sr_Cyrl.g.dart
-+++ b/app/lib/gen/strings_sr_Cyrl.g.dart
-@@ -41,7 +41,7 @@ class TranslationsSrCyrl extends TranslationsSr with BaseTranslations<AppLocale,
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$sr_Cyrl general = _Translations$general$sr_Cyrl._(_root);
-   @override
-diff --git a/app/lib/gen/strings_sv.g.dart b/app/lib/gen/strings_sv.g.dart
-index a922fc1..f93d850 100644
---- a/app/lib/gen/strings_sv.g.dart
-+++ b/app/lib/gen/strings_sv.g.dart
-@@ -40,7 +40,7 @@ class TranslationsSv extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$sv general = _Translations$general$sv._(_root);
-   @override
-diff --git a/app/lib/gen/strings_ta.g.dart b/app/lib/gen/strings_ta.g.dart
-index 59c69e2..26e4f4f 100644
---- a/app/lib/gen/strings_ta.g.dart
-+++ b/app/lib/gen/strings_ta.g.dart
-@@ -40,7 +40,7 @@ class TranslationsTa extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'உள்ளக';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$ta general = _Translations$general$ta._(_root);
-   @override
-diff --git a/app/lib/gen/strings_th.g.dart b/app/lib/gen/strings_th.g.dart
-index eacdb36..dc1bef6 100644
---- a/app/lib/gen/strings_th.g.dart
-+++ b/app/lib/gen/strings_th.g.dart
-@@ -40,7 +40,7 @@ class TranslationsTh extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$th general = _Translations$general$th._(_root);
-   @override
-diff --git a/app/lib/gen/strings_tr.g.dart b/app/lib/gen/strings_tr.g.dart
-index 02b371b..103e8d0 100644
---- a/app/lib/gen/strings_tr.g.dart
-+++ b/app/lib/gen/strings_tr.g.dart
-@@ -40,7 +40,7 @@ class TranslationsTr extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$tr general = _Translations$general$tr._(_root);
-   @override
-diff --git a/app/lib/gen/strings_uk.g.dart b/app/lib/gen/strings_uk.g.dart
-index b5dd315..916a8eb 100644
---- a/app/lib/gen/strings_uk.g.dart
-+++ b/app/lib/gen/strings_uk.g.dart
-@@ -40,7 +40,7 @@ class TranslationsUk extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$uk general = _Translations$general$uk._(_root);
-   @override
-diff --git a/app/lib/gen/strings_ur.g.dart b/app/lib/gen/strings_ur.g.dart
-index 1f6360d..ce950ce 100644
---- a/app/lib/gen/strings_ur.g.dart
-+++ b/app/lib/gen/strings_ur.g.dart
-@@ -40,7 +40,7 @@ class TranslationsUr extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$ur general = _Translations$general$ur._(_root);
-   @override
-diff --git a/app/lib/gen/strings_uz.g.dart b/app/lib/gen/strings_uz.g.dart
-index 621ed9f..b5ef783 100644
---- a/app/lib/gen/strings_uz.g.dart
-+++ b/app/lib/gen/strings_uz.g.dart
-@@ -40,7 +40,7 @@ class TranslationsUz extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$uz general = _Translations$general$uz._(_root);
-   @override
-diff --git a/app/lib/gen/strings_vi.g.dart b/app/lib/gen/strings_vi.g.dart
-index d9da04f..b55eee2 100644
---- a/app/lib/gen/strings_vi.g.dart
-+++ b/app/lib/gen/strings_vi.g.dart
-@@ -40,7 +40,7 @@ class TranslationsVi extends Translations with BaseTranslations<AppLocale, Trans
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final _Translations$general$vi general = _Translations$general$vi._(_root);
-   @override
-diff --git a/app/lib/gen/strings_zh_CN.g.dart b/app/lib/gen/strings_zh_CN.g.dart
-index 290349f..6c495d1 100644
---- a/app/lib/gen/strings_zh_CN.g.dart
-+++ b/app/lib/gen/strings_zh_CN.g.dart
-@@ -40,7 +40,7 @@ class TranslationsZhCn extends Translations with BaseTranslations<AppLocale, Tra
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final Translations$general$zh_CN general = Translations$general$zh_CN.internal(_root);
-   @override
-diff --git a/app/lib/gen/strings_zh_HK.g.dart b/app/lib/gen/strings_zh_HK.g.dart
-index c3f76ec..bce9ee1 100644
---- a/app/lib/gen/strings_zh_HK.g.dart
-+++ b/app/lib/gen/strings_zh_HK.g.dart
-@@ -40,7 +40,7 @@ class TranslationsZhHk extends Translations with BaseTranslations<AppLocale, Tra
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final Translations$general$zh_HK general = Translations$general$zh_HK.internal(_root);
-   @override
-diff --git a/app/lib/gen/strings_zh_TW.g.dart b/app/lib/gen/strings_zh_TW.g.dart
-index e30b410..fffd316 100644
---- a/app/lib/gen/strings_zh_TW.g.dart
-+++ b/app/lib/gen/strings_zh_TW.g.dart
-@@ -40,7 +40,7 @@ class TranslationsZhTw extends Translations with BaseTranslations<AppLocale, Tra
- 
-   // Translations
-   @override
--  String get appName => 'LocalSend';
-+  String get appName => 'Link Drop';
-   @override
-   late final Translations$general$zh_TW general = Translations$general$zh_TW.internal(_root);
-   @override
-diff --git a/app/lib/main.dart b/app/lib/main.dart
-index 1cfe814..a295e06 100644
---- a/app/lib/main.dart
-+++ b/app/lib/main.dart
-@@ -12,6 +12,7 @@ import 'package:localsend_app/provider/settings_provider.dart';
- import 'package:localsend_app/provider/tv_provider.dart';
- import 'package:localsend_app/util/native/platform_check.dart';
- import 'package:localsend_app/util/ui/dynamic_colors.dart';
-+import 'package:localsend_app/widget/glass_background.dart';
- import 'package:localsend_app/widget/tv_text_field_shortcuts.dart';
- import 'package:localsend_app/widget/watcher/life_cycle_watcher.dart';
- import 'package:localsend_app/widget/watcher/shortcut_watcher.dart';
-@@ -95,7 +96,7 @@ class LocalSendApp extends StatelessWidget {
-               theme: getTheme(colorMode, customColor, Brightness.light, dynamicColors, isTv: isTv),
-               darkTheme: getTheme(colorMode, customColor, Brightness.dark, dynamicColors, isTv: isTv),
-               themeMode: colorMode == ColorMode.oled ? ThemeMode.dark : themeMode,
--              builder: (context, child) => WindowBrightnessWatcher(child: TvTextFieldShortcuts(child: child!)),
-+              builder: (context, child) => GlassBackground(child: WindowBrightnessWatcher(child: TvTextFieldShortcuts(child: child!))),
-               navigatorKey: context.read(navigationProvider).key,
-               home: RouterinoHome(
-                 builder: () => const HomePage(
-diff --git a/app/lib/pages/about/about_page.dart b/app/lib/pages/about/about_page.dart
-index 00a23e6..582025e 100644
---- a/app/lib/pages/about/about_page.dart
-+++ b/app/lib/pages/about/about_page.dart
-@@ -1,28 +1,17 @@
--import 'package:collection/collection.dart';
--import 'package:flutter/gestures.dart';
- import 'package:flutter/material.dart';
- import 'package:localsend_app/gen/strings.g.dart';
- import 'package:localsend_app/pages/debug/debug_page.dart';
--import 'package:localsend_app/util/i18n.dart';
-+import 'package:localsend_app/widget/fade_slide_in.dart';
- import 'package:localsend_app/widget/local_send_logo.dart';
- import 'package:localsend_app/widget/responsive_list_view.dart';
- import 'package:routerino/routerino.dart';
- import 'package:url_launcher/url_launcher.dart';
- 
--part 'contributors.dart';
--
--part 'packagers.dart';
--
--part 'translators.dart';
--
--final _translatorWithGithubRegex = RegExp(r'(.+) \(@([\w\-_]+)\)');
--
- class AboutPage extends StatelessWidget {
-   const AboutPage();
- 
-   @override
-   Widget build(BuildContext context) {
--    final primaryColor = Theme.of(context).colorScheme.primary;
-     return Scaffold(
-       appBar: AppBar(
-         title: Text(t.aboutPage.title),
-@@ -31,147 +20,49 @@ class AboutPage extends StatelessWidget {
-         padding: const EdgeInsets.symmetric(horizontal: 15),
-         children: [
-           const SizedBox(height: 20),
--          const LocalSendLogo(withText: true),
--          Text(
--            '© ${DateTime.now().year} Tien Nam Do',
--            textAlign: TextAlign.center,
--          ),
-+          const FadeSlideIn(child: LocalSendLogo(withText: true)),
-           const SizedBox(height: 10),
--          Center(
--            child: TextButton(
--              onPressed: () async {
--                await launchUrl(Uri.parse('https://localsend.org'));
--              },
--              child: const Text('localsend.org'),
-+          const FadeSlideIn(
-+            delay: Duration(milliseconds: 120),
-+            child: Text(
-+              'Based on LocalSend · Apache License 2.0',
-+              textAlign: TextAlign.center,
-             ),
-           ),
--          const SizedBox(height: 10),
--          Text(t.aboutPage.description.join('\n\n')),
-           const SizedBox(height: 20),
--          Text(t.aboutPage.author, style: const TextStyle(fontWeight: FontWeight.bold)),
--          Text.rich(
--            _buildContributor(
--              label: 'Tien Nam Do (@Tienisto)',
--              primaryColor: primaryColor,
-+          const FadeSlideIn(
-+            delay: Duration(milliseconds: 200),
-+            child: Text(
-+              'Send files and messages to nearby devices over your local network. Fast, private, no internet needed.',
-+              textAlign: TextAlign.center,
-             ),
-           ),
-           const SizedBox(height: 20),
--          Text(t.aboutPage.contributors, style: const TextStyle(fontWeight: FontWeight.bold)),
--          ..._contributors.map((contributor) {
--            return Text.rich(
--              _buildContributor(
--                label: contributor,
--                primaryColor: primaryColor,
--              ),
--            );
--          }),
--          const SizedBox(height: 20),
--          Text(t.aboutPage.packagers, style: const TextStyle(fontWeight: FontWeight.bold)),
--          Table(
--            columnWidths: const {
--              0: IntrinsicColumnWidth(),
--              1: FlexColumnWidth(),
--            },
--            children: [
--              ..._packagers.entries.map(
--                (e) => TableRow(
--                  children: [
--                    Padding(
--                      padding: const EdgeInsets.only(right: 10),
--                      child: Text(e.key),
--                    ),
--                    Text.rich(
--                      TextSpan(
--                        children: e.value.mapIndexed(
--                          (index, translator) {
--                            return _buildContributor(
--                              label: translator,
--                              primaryColor: primaryColor,
--                              newLine: index != 0,
--                            );
--                          },
--                        ).toList(),
--                      ),
--                    ),
--                  ],
-+          FadeSlideIn(
-+            delay: const Duration(milliseconds: 280),
-+            child: Column(
-+              crossAxisAlignment: CrossAxisAlignment.start,
-+              children: [
-+                TextButton(
-+                  onPressed: () async {
-+                    await launchUrl(Uri.parse('https://www.apache.org/licenses/LICENSE-2.0'));
-+                  },
-+                  child: const Text('Apache License 2.0'),
-                 ),
--              ),
--            ],
--          ),
--          const SizedBox(height: 20),
--          Text(t.aboutPage.translators, style: const TextStyle(fontWeight: FontWeight.bold)),
--          Table(
--            columnWidths: const {
--              0: IntrinsicColumnWidth(),
--              1: FlexColumnWidth(),
--            },
--            children: [
--              ..._translators.entries.map(
--                (e) => TableRow(
--                  children: [
--                    Padding(
--                      padding: const EdgeInsets.only(right: 10),
--                      child: Text(e.key.getLocaleName()),
--                    ),
--                    Text.rich(
--                      TextSpan(
--                        children: e.value.mapIndexed(
--                          (index, translator) {
--                            return _buildContributor(
--                              label: translator,
--                              primaryColor: primaryColor,
--                              newLine: index != 0,
--                            );
--                          },
--                        ).toList(),
--                      ),
--                    ),
--                  ],
-+                TextButton(
-+                  onPressed: () async {
-+                    await context.push(() => const LicensePage());
-+                  },
-+                  child: const Text('License Notices'),
-                 ),
--              ),
--            ],
--          ),
--          const SizedBox(height: 20),
--          Column(
--            crossAxisAlignment: CrossAxisAlignment.start,
--            children: [
--              TextButton(
--                onPressed: () async {
--                  await launchUrl(Uri.parse('https://localsend.org'));
--                },
--                child: const Text('Homepage'),
--              ),
--              TextButton(
--                onPressed: () async {
--                  await launchUrl(Uri.parse('https://github.com/localsend/localsend'), mode: LaunchMode.externalApplication);
--                },
--                child: const Text('Source Code (Github)'),
--              ),
--              TextButton(
--                onPressed: () async {
--                  await launchUrl(Uri.parse('https://codeberg.org/localsend/localsend'), mode: LaunchMode.externalApplication);
--                },
--                child: const Text('Source Code (Codeberg)'),
--              ),
--              TextButton(
--                onPressed: () async {
--                  await launchUrl(Uri.parse('https://www.apache.org/licenses/LICENSE-2.0'));
--                },
--                child: const Text('Apache License 2.0'),
--              ),
--              TextButton(
--                onPressed: () async {
--                  await context.push(() => const LicensePage());
--                },
--                child: const Text('License Notices'),
--              ),
--              TextButton(
--                onPressed: () async {
--                  await context.push(() => const DebugPage());
--                },
--                child: const Text('Debugging'),
--              ),
--            ],
-+                TextButton(
-+                  onPressed: () async {
-+                    await context.push(() => const DebugPage());
-+                  },
-+                  child: const Text('Debugging'),
-+                ),
-+              ],
-+            ),
-           ),
-           const SizedBox(height: 50),
-         ],
-@@ -179,44 +70,3 @@ class AboutPage extends StatelessWidget {
-     );
-   }
- }
--
--/// Displays the contributor name and links to their github profile.
--InlineSpan _buildContributor({required String label, required Color primaryColor, bool newLine = false}) {
--  final newLineStr = newLine ? '\n' : '';
--
--  if (label.startsWith('@')) {
--    // Only github name
--    return TextSpan(
--      text: '$newLineStr$label',
--      style: TextStyle(color: primaryColor),
--      recognizer: TapGestureRecognizer()
--        ..onTap = () async {
--          await launchUrl(Uri.parse('https://github.com/${label.substring(1)}'), mode: LaunchMode.externalApplication);
--        },
--    );
--  }
--
--  final match = _translatorWithGithubRegex.firstMatch(label);
--  if (match != null) {
--    // Full name and github name
--    final fullName = match.group(1)!;
--    final githubName = match.group(2)!;
--    return TextSpan(
--      children: [
--        TextSpan(text: '$newLineStr$fullName'),
--        const TextSpan(text: ' '),
--        TextSpan(
--          text: '@$githubName',
--          style: TextStyle(color: primaryColor),
--          recognizer: TapGestureRecognizer()
--            ..onTap = () async {
--              await launchUrl(Uri.parse('https://github.com/$githubName'), mode: LaunchMode.externalApplication);
--            },
--        ),
--      ],
--    );
--  }
--
--  // Only full name
--  return TextSpan(text: '$newLineStr$label');
--}
-diff --git a/app/lib/pages/home_page.dart b/app/lib/pages/home_page.dart
-index 834862d..e272b4e 100644
---- a/app/lib/pages/home_page.dart
-+++ b/app/lib/pages/home_page.dart
-@@ -1,4 +1,5 @@
- import 'dart:io';
-+import 'dart:ui' show ImageFilter;
- 
- import 'package:desktop_drop/desktop_drop.dart';
- import 'package:flutter/material.dart';
-@@ -123,7 +124,7 @@ class _HomePageState extends State<HomePage> with Refena {
-                               children: [
-                                 SizedBox(height: 20),
-                                 Text(
--                                  'LocalSend',
-+                                  'Link Drop',
-                                   style: TextStyle(fontSize: 32, fontWeight: FontWeight.bold),
-                                   textAlign: TextAlign.center,
-                                 ),
-@@ -172,12 +173,17 @@ class _HomePageState extends State<HomePage> with Refena {
-               ),
-             ),
-             bottomNavigationBar: sizingInformation.isMobile
--                ? NavigationBar(
--                    selectedIndex: vm.currentTab.index,
--                    onDestinationSelected: (index) => vm.changeTab(HomeTab.values[index]),
--                    destinations: HomeTab.values.map((tab) {
--                      return NavigationDestination(icon: Icon(tab.icon), label: tab.label);
--                    }).toList(),
-+                ? ClipRect(
-+                    child: BackdropFilter(
-+                      filter: ImageFilter.blur(sigmaX: 24, sigmaY: 24),
-+                      child: NavigationBar(
-+                        selectedIndex: vm.currentTab.index,
-+                        onDestinationSelected: (index) => vm.changeTab(HomeTab.values[index]),
-+                        destinations: HomeTab.values.map((tab) {
-+                          return NavigationDestination(icon: Icon(tab.icon), label: tab.label);
-+                        }).toList(),
-+                      ),
-+                    ),
-                   )
-                 : null,
-           );
-diff --git a/app/lib/pages/home_page_controller.dart b/app/lib/pages/home_page_controller.dart
-index 6fd6ad0..37a8eec 100644
---- a/app/lib/pages/home_page_controller.dart
-+++ b/app/lib/pages/home_page_controller.dart
-@@ -36,7 +36,16 @@ class ChangeTabAction extends ReduxAction<HomePageController, HomePageVm> {
- 
-   @override
-   HomePageVm reduce() {
--    state.controller.jumpToPage(tab.index);
-+    if (state.controller.hasClients) {
-+      // ignore: discarded_futures
-+      state.controller.animateToPage(
-+        tab.index,
-+        duration: const Duration(milliseconds: 380),
-+        curve: Curves.easeOutCubic,
-+      );
-+    } else {
-+      state.controller.jumpToPage(tab.index);
-+    }
-     return HomePageVm(
-       controller: state.controller,
-       currentTab: tab,
-diff --git a/app/lib/pages/tabs/settings_tab.dart b/app/lib/pages/tabs/settings_tab.dart
-index 9090be8..a3bf641 100644
---- a/app/lib/pages/tabs/settings_tab.dart
-+++ b/app/lib/pages/tabs/settings_tab.dart
-@@ -5,7 +5,7 @@ import 'package:localsend_app/gen/strings.g.dart';
- import 'package:localsend_app/model/persistence/color_mode.dart';
- import 'package:localsend_app/pages/about/about_page.dart';
- import 'package:localsend_app/pages/changelog_page.dart';
--import 'package:localsend_app/pages/donation/donation_page.dart';
-+import 'package:localsend_app/widget/fade_slide_in.dart';
- import 'package:localsend_app/pages/settings/network_interfaces_page.dart';
- import 'package:localsend_app/pages/tabs/settings_tab_controller.dart';
- import 'package:localsend_app/provider/network/server/server_provider.dart';
-@@ -548,23 +548,6 @@ class SettingsTab extends StatelessWidget {
-                     await context.push(() => const AboutPage());
-                   },
-                 ),
--                _ButtonEntry(
--                  label: t.settingsTab.other.support,
--                  buttonLabel: t.settingsTab.other.donate,
--                  onTap: () async {
--                    await context.push(() => const DonationPage());
--                  },
--                ),
--                _ButtonEntry(
--                  label: t.settingsTab.other.privacyPolicy,
--                  buttonLabel: t.general.open,
--                  onTap: () async {
--                    await launchUrl(
--                      Uri.parse('https://localsend.org/privacy'),
--                      mode: LaunchMode.externalApplication,
--                    );
--                  },
--                ),
-                 if (checkPlatform([TargetPlatform.iOS, TargetPlatform.macOS]))
-                   _ButtonEntry(
-                     label: t.settingsTab.other.termsOfUse,
-@@ -606,7 +589,7 @@ class SettingsTab extends StatelessWidget {
-                   orElse: () => Container(),
-                 ),
-             Text(
--              '© ${DateTime.now().year} Tien Nam Do',
-+              'Based on LocalSend · Apache License 2.0',
-               textAlign: TextAlign.center,
-             ),
-             Center(
-@@ -788,7 +771,9 @@ class _SettingsSection extends StatelessWidget {
-   });
- 
-   @override
--  Widget build(BuildContext context) {
-+  Widget build(BuildContext context) => FadeSlideIn(child: _body(context));
-+
-+  Widget _body(BuildContext context) {
-     return Padding(
-       padding: padding,
-       child: Card(
-diff --git a/app/lib/provider/persistence_provider.dart b/app/lib/provider/persistence_provider.dart
-index d9fa086..fa688ff 100644
---- a/app/lib/provider/persistence_provider.dart
-+++ b/app/lib/provider/persistence_provider.dart
-@@ -290,9 +290,9 @@ class PersistenceService {
-   ThemeMode getTheme() {
-     final value = _prefs.getString(_themeKey);
-     if (value == null) {
--      return ThemeMode.system;
-+      return ThemeMode.dark;
-     }
--    return ThemeMode.values.firstWhereOrNull((theme) => theme.name == value) ?? ThemeMode.system;
-+    return ThemeMode.values.firstWhereOrNull((theme) => theme.name == value) ?? ThemeMode.dark;
-   }
- 
-   Future<void> setTheme(ThemeMode theme) async {
-diff --git a/app/lib/util/ui/glass_page_transitions.dart b/app/lib/util/ui/glass_page_transitions.dart
-new file mode 100644
-index 0000000..2ecf4c9
---- /dev/null
-+++ b/app/lib/util/ui/glass_page_transitions.dart
-@@ -0,0 +1,36 @@
-+import 'package:flutter/material.dart';
-+
-+/// Soft page transition: the new page fades in while rising and scaling up a little,
-+/// the page underneath fades out and shrinks slightly. Works with transparent scaffolds.
-+class GlassPageTransitionsBuilder extends PageTransitionsBuilder {
-+  const GlassPageTransitionsBuilder();
-+
-+  @override
-+  Widget buildTransitions<T>(
-+    PageRoute<T> route,
-+    BuildContext context,
-+    Animation<double> animation,
-+    Animation<double> secondaryAnimation,
-+    Widget child,
-+  ) {
-+    final enter = animation.drive(CurveTween(curve: Curves.easeOutCubic));
-+    final exit = secondaryAnimation.drive(CurveTween(curve: Curves.easeOutCubic));
-+
-+    return FadeTransition(
-+      opacity: Tween<double>(begin: 1, end: 0).animate(exit),
-+      child: ScaleTransition(
-+        scale: Tween<double>(begin: 1, end: 0.96).animate(exit),
-+        child: FadeTransition(
-+          opacity: enter,
-+          child: SlideTransition(
-+            position: Tween<Offset>(begin: const Offset(0, 0.05), end: Offset.zero).animate(enter),
-+            child: ScaleTransition(
-+              scale: Tween<double>(begin: 0.97, end: 1).animate(enter),
-+              child: child,
-+            ),
-+          ),
-+        ),
-+      ),
-+    );
-+  }
-+}
-diff --git a/app/lib/widget/big_button.dart b/app/lib/widget/big_button.dart
-index 6391658..3b99a14 100644
---- a/app/lib/widget/big_button.dart
-+++ b/app/lib/widget/big_button.dart
-@@ -1,5 +1,6 @@
- import 'package:flutter/material.dart';
- import 'package:localsend_app/config/theme.dart';
-+import 'package:localsend_app/widget/press_scale.dart';
- import 'package:localsend_app/widget/responsive_builder.dart';
- 
- class BigButton extends StatelessWidget {
-@@ -25,7 +26,8 @@ class BigButton extends StatelessWidget {
-     final colorScheme = Theme.of(context).colorScheme;
-     final sizingInformation = SizingInformation(MediaQuery.sizeOf(context).width);
-     final buttonWidth = width ?? (sizingInformation.isDesktop ? desktopWidth : mobileWidth);
--    return SizedBox(
-+    return PressScale(
-+      child: SizedBox(
-       width: buttonWidth,
-       height: 65.0,
-       child: ElevatedButton(
-@@ -33,7 +35,7 @@ class BigButton extends StatelessWidget {
-           backgroundColor: filled ? colorScheme.primary : colorScheme.secondaryContainerIfDark,
-           foregroundColor: filled ? colorScheme.onPrimary : colorScheme.onSecondaryContainerIfDark,
-           shape: RoundedRectangleBorder(
--            borderRadius: BorderRadius.circular(10),
-+            borderRadius: BorderRadius.circular(16),
-           ),
-           padding: const EdgeInsets.only(left: 2, right: 2, top: 10, bottom: 8),
-         ),
-@@ -50,6 +52,7 @@ class BigButton extends StatelessWidget {
-           ],
-         ),
-       ),
-+      ),
-     );
-   }
- }
-diff --git a/app/lib/widget/fade_slide_in.dart b/app/lib/widget/fade_slide_in.dart
-new file mode 100644
-index 0000000..f7f0996
---- /dev/null
-+++ b/app/lib/widget/fade_slide_in.dart
-@@ -0,0 +1,87 @@
-+import 'dart:async';
-+
-+import 'package:flutter/material.dart';
-+import 'package:localsend_app/provider/settings_provider.dart';
-+import 'package:refena_flutter/refena_flutter.dart';
-+
-+/// Fades its child in while sliding it up a little, once, when it first appears.
-+class FadeSlideIn extends StatefulWidget {
-+  final Widget child;
-+  final Duration delay;
-+  final Duration duration;
-+  final double offsetY;
-+
-+  const FadeSlideIn({
-+    required this.child,
-+    this.delay = Duration.zero,
-+    this.duration = const Duration(milliseconds: 450),
-+    this.offsetY = 20,
-+    super.key,
-+  });
-+
-+  @override
-+  State<FadeSlideIn> createState() => _FadeSlideInState();
-+}
-+
-+class _FadeSlideInState extends State<FadeSlideIn> with SingleTickerProviderStateMixin {
-+  late final AnimationController _controller;
-+  late final CurvedAnimation _curve;
-+  Timer? _timer;
-+  bool _started = false;
-+
-+  @override
-+  void initState() {
-+    super.initState();
-+    _controller = AnimationController(vsync: this, duration: widget.duration);
-+    _curve = CurvedAnimation(parent: _controller, curve: Curves.easeOutCubic);
-+  }
-+
-+  @override
-+  void didChangeDependencies() {
-+    super.didChangeDependencies();
-+    if (_started) {
-+      return;
-+    }
-+    _started = true;
-+
-+    final animate = context.read(settingsProvider).enableAnimations && !MediaQuery.disableAnimationsOf(context);
-+    if (!animate) {
-+      _controller.value = 1;
-+    } else if (widget.delay == Duration.zero) {
-+      // ignore: discarded_futures
-+      _controller.forward();
-+    } else {
-+      _timer = Timer(widget.delay, () {
-+        if (mounted) {
-+          // ignore: discarded_futures
-+          _controller.forward();
-+        }
-+      });
-+    }
-+  }
-+
-+  @override
-+  void dispose() {
-+    _timer?.cancel();
-+    _curve.dispose();
-+    _controller.dispose();
-+    super.dispose();
-+  }
-+
-+  @override
-+  Widget build(BuildContext context) {
-+    return AnimatedBuilder(
-+      animation: _curve,
-+      child: widget.child,
-+      builder: (context, child) {
-+        return Opacity(
-+          opacity: _curve.value,
-+          child: Transform.translate(
-+            offset: Offset(0, (1 - _curve.value) * widget.offsetY),
-+            child: child,
-+          ),
-+        );
-+      },
-+    );
-+  }
-+}
-diff --git a/app/lib/widget/glass_background.dart b/app/lib/widget/glass_background.dart
-new file mode 100644
-index 0000000..c4973df
---- /dev/null
-+++ b/app/lib/widget/glass_background.dart
-@@ -0,0 +1,96 @@
-+import 'dart:math' as math;
-+
-+import 'package:flutter/material.dart';
-+import 'package:localsend_app/provider/settings_provider.dart';
-+import 'package:refena_flutter/refena_flutter.dart';
-+
-+/// Slowly drifting, blurred colour glows behind the whole app.
-+/// Pages use transparent scaffolds, so this is what shines through the glass cards.
-+class GlassBackground extends StatefulWidget {
-+  final Widget child;
-+
-+  const GlassBackground({required this.child, super.key});
-+
-+  @override
-+  State<GlassBackground> createState() => _GlassBackgroundState();
-+}
-+
-+class _GlassBackgroundState extends State<GlassBackground> with SingleTickerProviderStateMixin {
-+  late final AnimationController _controller;
-+
-+  @override
-+  void initState() {
-+    super.initState();
-+    _controller = AnimationController(vsync: this, duration: const Duration(seconds: 28));
-+  }
-+
-+  @override
-+  void didChangeDependencies() {
-+    super.didChangeDependencies();
-+    final animate = context.read(settingsProvider).enableAnimations && !MediaQuery.disableAnimationsOf(context);
-+    if (animate) {
-+      if (!_controller.isAnimating) {
-+        // ignore: discarded_futures
-+        _controller.repeat();
-+      }
-+    } else {
-+      _controller.stop();
-+    }
-+  }
-+
-+  @override
-+  void dispose() {
-+    _controller.dispose();
-+    super.dispose();
-+  }
-+
-+  Widget _glow(Alignment center, Color color, double radius, double alpha) {
-+    return DecoratedBox(
-+      decoration: BoxDecoration(
-+        gradient: RadialGradient(
-+          center: center,
-+          radius: radius,
-+          colors: [color.withValues(alpha: alpha), color.withValues(alpha: 0)],
-+        ),
-+      ),
-+    );
-+  }
-+
-+  @override
-+  Widget build(BuildContext context) {
-+    final scheme = Theme.of(context).colorScheme;
-+    final dark = scheme.brightness == Brightness.dark;
-+
-+    // The OLED colour mode wants real black, so no glows there.
-+    if (dark && scheme.surface == Colors.black) {
-+      return ColoredBox(color: Colors.black, child: widget.child);
-+    }
-+
-+    final base = dark ? const Color(0xFF070714) : const Color(0xFFF3F2FF);
-+    final alpha = dark ? 0.42 : 0.38;
-+
-+    return Stack(
-+      fit: StackFit.expand,
-+      children: [
-+        ColoredBox(color: base),
-+        RepaintBoundary(
-+          child: AnimatedBuilder(
-+            animation: _controller,
-+            builder: (context, _) {
-+              final t = _controller.value * 2 * math.pi;
-+              return Stack(
-+                fit: StackFit.expand,
-+                children: [
-+                  _glow(Alignment(math.cos(t) * 0.9, -0.6 + math.sin(t) * 0.3), scheme.primary, 1.1, alpha),
-+                  _glow(Alignment(math.sin(t + 2.1) * 0.9, 0.7 + math.cos(t + 1.0) * 0.25), scheme.tertiary, 1.0, alpha),
-+                  _glow(Alignment(math.cos(-t + 4.2) * 0.8, math.sin(-t + 4.2) * 0.8), scheme.secondary, 0.9, alpha * 0.8),
-+                ],
-+              );
-+            },
-+          ),
-+        ),
-+        widget.child,
-+      ],
-+    );
-+  }
-+}
-diff --git a/app/lib/widget/list_tile/custom_list_tile.dart b/app/lib/widget/list_tile/custom_list_tile.dart
-index 50df780..56c926f 100644
---- a/app/lib/widget/list_tile/custom_list_tile.dart
-+++ b/app/lib/widget/list_tile/custom_list_tile.dart
-@@ -1,5 +1,6 @@
- import 'package:flutter/material.dart';
- import 'package:localsend_app/config/theme.dart';
-+import 'package:localsend_app/widget/fade_slide_in.dart';
- import 'package:localsend_app/widget/tv_focus_ring.dart';
- 
- class CustomListTile extends StatelessWidget {
-@@ -20,8 +21,10 @@ class CustomListTile extends StatelessWidget {
-   });
- 
-   @override
--  Widget build(BuildContext context) {
--    const borderRadius = BorderRadius.all(Radius.circular(10));
-+  Widget build(BuildContext context) => FadeSlideIn(child: _card(context));
-+
-+  Widget _card(BuildContext context) {
-+    const borderRadius = BorderRadius.all(Radius.circular(18));
-     const shape = RoundedRectangleBorder(borderRadius: borderRadius);
-     return Card(
-       margin: EdgeInsets.zero,
-diff --git a/app/lib/widget/local_send_logo.dart b/app/lib/widget/local_send_logo.dart
-index 5febff2..d7e745a 100644
---- a/app/lib/widget/local_send_logo.dart
-+++ b/app/lib/widget/local_send_logo.dart
-@@ -24,7 +24,7 @@ class LocalSendLogo extends StatelessWidget {
-         children: [
-           logo,
-           const Text(
--            'LocalSend',
-+            'Link Drop',
-             style: TextStyle(fontSize: 36, fontWeight: FontWeight.bold),
-             textAlign: TextAlign.center,
-           ),
-diff --git a/app/lib/widget/press_scale.dart b/app/lib/widget/press_scale.dart
-new file mode 100644
-index 0000000..a0c34b9
---- /dev/null
-+++ b/app/lib/widget/press_scale.dart
-@@ -0,0 +1,38 @@
-+import 'package:flutter/material.dart';
-+
-+/// Shrinks its child slightly while a finger or pointer is pressed on it.
-+/// It only listens to raw pointer events, so taps still reach the child.
-+class PressScale extends StatefulWidget {
-+  final Widget child;
-+  final double scale;
-+
-+  const PressScale({required this.child, this.scale = 0.94, super.key});
-+
-+  @override
-+  State<PressScale> createState() => _PressScaleState();
-+}
-+
-+class _PressScaleState extends State<PressScale> {
-+  bool _down = false;
-+
-+  void _set(bool down) {
-+    if (_down != down) {
-+      setState(() => _down = down);
-+    }
-+  }
-+
-+  @override
-+  Widget build(BuildContext context) {
-+    return Listener(
-+      onPointerDown: (_) => _set(true),
-+      onPointerUp: (_) => _set(false),
-+      onPointerCancel: (_) => _set(false),
-+      child: AnimatedScale(
-+        scale: _down ? widget.scale : 1,
-+        duration: const Duration(milliseconds: 120),
-+        curve: Curves.easeOut,
-+        child: widget.child,
-+      ),
-+    );
-+  }
-+}
+diff --git a/app/android/app/src/main/res/drawable/banner.png b/app/android/app/src/main/res/drawable/banner.png
+index 0584510fb267de29142695ac6fc5750cde8ef621..86fd3e7b469a1d38e4ea77599ca6465cd71be3e8 100644
+GIT binary patch
+literal 65142
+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
+LNkvXXu0mjf$P43X
+
+literal 8472
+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
+
+diff --git a/app/android/app/src/main/res/drawable/ic_launcher_foreground.xml b/app/android/app/src/main/res/drawable/ic_launcher_foreground.xml
+index ca988cf..2f5ba5c 100644
+--- a/app/android/app/src/main/res/drawable/ic_launcher_foreground.xml
++++ b/app/android/app/src/main/res/drawable/ic_launcher_foreground.xml
+@@ -1,26 +1,21 @@
+ <vector xmlns:android="http://schemas.android.com/apk/res/android"
+     android:width="108dp"
+     android:height="108dp"
+-    android:viewportWidth="108"
+-    android:viewportHeight="108">
+-  <group android:scaleX="0.09070312"
+-      android:scaleY="0.09070312"
+-      android:translateX="7.56"
+-      android:translateY="7.56">
++    android:viewportWidth="512"
++    android:viewportHeight="512">
++  <group android:scaleX="0.8"
++      android:scaleY="0.8"
++      android:pivotX="256"
++      android:pivotY="256"
++      android:translateY="-15">
+     <path
+-        android:pathData="M512,512m-287,0a287,287 0,1 1,574 0a287,287 0,1 1,-574 0"
+-        android:strokeWidth="50"
+-        android:fillColor="#00000000"
+-        android:strokeColor="#008080"
+-        android:strokeLineCap="round"/>
++        android:pathData="M256,92 C256,92 148,214 148,286 A108,108 0 0 0 364,286 C364,214 256,92 256,92 Z"
++        android:fillColor="#8B5CF6"/>
+     <path
+-        android:pathData="M512,512m-185,0a185,185 0,1 1,370 0a185,185 0,1 1,-370 0"
+-        android:strokeWidth="50"
++        android:pathData="M110,392 A146,56 0 0 0 402,392"
++        android:strokeWidth="20"
+         android:fillColor="#00000000"
+-        android:strokeColor="#008080"
++        android:strokeColor="#22D3EE"
+         android:strokeLineCap="round"/>
+-    <path
+-        android:pathData="M512,512m-100,0a100,100 0,1 1,200 0a100,100 0,1 1,-200 0"
+-        android:fillColor="#008080"/>
+   </group>
+ </vector>
+diff --git a/app/android/app/src/main/res/mipmap-hdpi/ic_launcher.png b/app/android/app/src/main/res/mipmap-hdpi/ic_launcher.png
+index d480834f753414fd7aa05a8a94405c38974fd906..706da456befcf3a80e0b8139366cbe24749ad4b7 100644
+GIT binary patch
+literal 8316
+zcmV-?AcNnDP)<h;3K|Lk000e1NJLTq002k;002k`1^@s6RqeA!000mGNkl<ZcmcGW
+z3#?^#b>6@A-}jEkk1>ACcxF5XOd!+{yBKV+!8Ud<ByLF>tg1~3kVjJ_m$pt?sV*Qn
+zBq|B0kU~wOgwje>)Jce%IHIK>6*Xzo5~)>-F%Y?F1AdIh<Hz9f+n%|5ul~OE-}~G<
+zo-w46y62wr?e(qqxButd@t~yX&v@<JdBu+N_FntWbN60z+rGWm+;Q%nYYuRqd-q(O
+zn|L+$8*}eoUVHj$&+e;o@1Co2&+aQ{ydwAPxe^=PeMRm*=M8n=@eSCo&)vIuozq|E
+z?7BR6pL2Phv+J@MUzg{ca~U?c>vg$n=WFY}<7=@m&0V`L&7C_h&0V~9o_z^;$$_)a
+ze$5>_cV2QE_)hQgXIxv~RiHh4u6^aX=YIcZPujNa!Aa9+q<C9O7b&z?ToF=cYC$N7
+zdgpDE-}F}kzW%e~i_T8YP=ywLLDfx<^Lv>jENHHqO8)fl+)JN}81!v~eMb58gFAP=
+z`Zv!!^OB1k{+(XWE70D(*Iu=6-<v+)V){lX{yG|Lce5IriWUW+r$lpbp2|asC=!6;
+zBLc(<UdQ=W`4w;izxfCplvjaoHtV~b-Hv;%pKu5E22O)0(UjYB%D*wR>5j9`y7=Gi
+zI`dUm>Upjc3Uuzd*S@($-bRtX?B+QyTSLr+R=k_8{B}Yx^@;tS(lOGB{o?x0`Q5AM
+z%@6S~=npV1{X$(N0K&Ar@{RXmj<=2xzlTt7&<U>N1lqUvO*hcuizJ^N!JU_PlU|k{
+zG^J3{=IaJx{vogKj1dH^{7c?~lHC;KMytztHjEJ`&WG)3s~a?M60gbw9T2fOe?K|I
+zF^|(~9d0T<@@(bw`#X2O>ISE7eH|mvzJ1reUZGn^8mKLh*s22dpM_tr*uFEjsfAxq
+zI&prdQ+3V2_*(ImW=Gv<b(IOfpdH<0=YCUj&;FpG?H~@XF#BFbq)lw-h;7r9x14$A
+z#aC#{wG!yO^WO5kM1GE9>k(F-C>NnEcev63O1MGn6Z#YXch9E)g~XM-kcKBa-&B6J
+zrT*3@-~GZbCrHonW6nHxE?bZeqg}^UUH3cQzb=ipopsiQFVuXk1j=#z6yoe$E$;vq
+zG4fjY1)&(m?{uN-ipQjm9r&{&?<e--=;Q0e{uJe?E}hs9ufU(aDG@L?`!fHMZ@%U#
+zB5e}yv}5z>vx|bC(tMRb{Qc%Sp48P51XHxKiE>O8<)&zgmkmPIPubiVBXCq8#Pj6O
+zQ#pV(?k7b!FVxzg$WXMVkQ8D6mSs%N^;7+-zP^QzAOMtMOMgs6BZwQvcfSmbGgqp-
+z-cJ!fc-C33yiQz=7p10;^x6)tDyHkT@Cz2{u=!@;7nDw%zt9m)p+POy6x<JOjp4C}
+zH5K31)v~F<H?0+h;}K7YC!$1ux&ZxVwX~PSZ@c>?%q~I^X%oBXRsJSn|146re<H57
+zZ{I
